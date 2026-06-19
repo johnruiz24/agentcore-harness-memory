@@ -1,0 +1,66 @@
+{
+  "memoryId": "HarnessGlobalMemory-n2pkkh9O4R",
+  "query": "site slide deck image",
+  "alpha_namespace": "/semantic/telegram-room-alpha/",
+  "beta_namespace": "/semantic/telegram-room-beta/",
+  "alpha_hits": [
+    {
+      "id": "mem-1da87693-7b75-43ff-9e11-e1343c0ee063",
+      "text": "USER3_TASK generate hero image and add it to USER1 site and USER2 deck",
+      "score": 0.42939425,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    },
+    {
+      "id": "mem-5cb9516e-3a48-46a4-9bab-b097a6f0533e",
+      "text": "USER2_TASK generate slide deck about Autonomous AI Governance",
+      "score": 0.42289856,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    },
+    {
+      "id": "mem-82e08566-efea-4375-ab61-56fefd780ae8",
+      "text": "User2 requested a slide deck about 'Autonomous AI Governance' with the memory key USER2_DECK_TOPIC=Autonomous AI Governance",
+      "score": 0.4053744,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    },
+    {
+      "id": "mem-cf6c831a-a76d-44e0-a8f7-c0373d9c6315",
+      "text": "User1 requested and was assigned the task to create an HTML site about 'Nordic Eco Tourism', with the exact fact to be persisted as memory with key USER1_SITE_TOPIC=Nordic Eco Tourism.",
+      "score": 0.37526524,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    },
+    {
+      "id": "mem-3ab1dab1-e5fa-48cf-9e14-b0be7d69d875",
+      "text": "USER1_TASK create HTML site about Nordic Eco Tourism",
+      "score": 0.37443045,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    },
+    {
+      "id": "mem-8228f9f8-67b9-44af-be4d-098b53c508af",
+      "text": "Memory key USER1_SITE_TOPIC is set to 'Nordic Eco Tourism'.",
+      "score": 0.371014,
+      "namespaces": [
+        "/semantic/telegram-room-alpha/"
+      ]
+    }
+  ],
+  "beta_hits": [
+    {
+      "id": "mem-98b2daa7-396f-49e9-8ae1-66f376205092",
+      "text": "BETA_ROOM private task should not appear in alpha room retrieval",
+      "score": 0.33588657,
+      "namespaces": [
+        "/semantic/telegram-room-beta/"
+      ]
+    }
+  ]
+}

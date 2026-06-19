@@ -1,0 +1,92 @@
+[
+  {
+    "file": "01-hero-continuity-bridge.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1300311
+  },
+  {
+    "file": "02-system-context-map.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1242497
+  },
+  {
+    "file": "03-control-vs-data-plane.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1333349
+  },
+  {
+    "file": "04-dashboard-run-three-flow.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1196925
+  },
+  {
+    "file": "05-shared-actor-session-isolation.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1337398
+  },
+  {
+    "file": "06-memory-record-lifecycle.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1363461
+  },
+  {
+    "file": "07-expected-format-validation-retry.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1164704
+  },
+  {
+    "file": "08-svg-and-integrate-contract.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1376462
+  },
+  {
+    "file": "09-artifact-materialization-pipeline.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1370711
+  },
+  {
+    "file": "10-observability-surface.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1443703
+  },
+  {
+    "file": "11-failure-mode-matrix.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1387446
+  },
+  {
+    "file": "12-agentic-memory-to-harness-bridge.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1423721
+  },
+  {
+    "file": "13-deployment-topology.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1268036
+  },
+  {
+    "file": "14-trust-boundaries-security.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1395604
+  },
+  {
+    "file": "15-operations-runbook-loop.png",
+    "ok": true,
+    "attempt": 1,
+    "sizeBytes": 1342688
+  }
+]

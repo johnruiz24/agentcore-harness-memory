@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harness Collaborative Chat Test</title>
+  <style>
+    :root {
+      --bg1: #0a1020;
+      --bg2: #121d36;
+      --card: rgba(17, 27, 48, 0.92);
+      --stroke: #2a3b63;
+      --text: #e8f0ff;
+      --muted: #9fb2d8;
+      --accent: #63e5ff;
+      --ok: #3ddc97;
+      --err: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 20% -10%, #1b3563 0%, transparent 35%),
+        radial-gradient(circle at 95% 10%, #234b74 0%, transparent 32%),
+        linear-gradient(160deg, var(--bg1), var(--bg2));
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 18px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(8px);
+    }
+    h1, h2 { margin: 0 0 10px; }
+    h1 { font-size: 1.1rem; letter-spacing: .01em; }
+    h2 { font-size: .98rem; color: var(--accent); }
+    .small { font-size: .82rem; color: var(--muted); }
+    .grid { display: grid; gap: 10px; }
+    label { font-size: .82rem; color: var(--muted); }
+    input, select, textarea, button {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid #314a7f;
+      background: #0f1b33;
+      color: var(--text);
+      padding: 10px 11px;
+      font: inherit;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    button {
+      cursor: pointer;
+      transition: transform .12s ease, border-color .12s ease;
+      font-weight: 600;
+    }
+    button:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .btn-main { background: linear-gradient(135deg, #1d6cff, #35b7ff); border: none; color: #051225; }
+    .btn-ghost { background: #11213f; }
+    .chatlog {
+      height: 62vh;
+      overflow: auto;
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 10px;
+      background: #0b1630;
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+    .msg {
+      border: 1px solid #2b3f6f;
+      border-radius: 10px;
+      padding: 9px;
+      background: rgba(23, 36, 67, 0.9);
+      white-space: pre-wrap;
+      line-height: 1.35;
+      font-size: .9rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: .75rem;
+      margin-bottom: 5px;
+    }
+    .ok { color: var(--ok); }
+    .err { color: var(--err); }
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      font-size: .81rem;
+      color: #c8d9ff;
+    }
+    @media (max-width: 1040px) {
+      .wrap { grid-template-columns: 1fr; }
+      .chatlog { height: 50vh; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <aside class="panel">
+      <h1>Harness Collaborative Chat</h1>
+      <div class="small">Test collaborative execution with 3 users in one shared channel/actor.</div>
+      <div class="grid" style="margin-top:12px">
+        <div>
+          <label>Harness ID</label>
+          <input id="harnessId" value="Enterprise_CollabDemo_IAM_0504-da7fT3P6cu" />
+        </div>
+        <div class="row">
+          <div>
+            <label>AWS Profile (optional)</label>
+            <input id="awsProfile" value="" placeholder="default-chain or named profile" />
+          </div>
+          <div>
+            <label>AWS Region</label>
+            <input id="awsRegion" value="eu-central-1" />
+          </div>
+        </div>
+        <div>
+          <label>API Bearer Token (Cognito JWT)</label>
+          <input id="apiToken" value="" placeholder="eyJraWQiOi..." />
+          <div class="small" style="margin-top:4px">Required for all /api/* calls in cloud deployment.</div>
+        </div>
+        <div>
+          <label>Channel ID (shared)</label>
+          <input id="channelId" value="cloud-demo-newharness-0504" />
+        </div>
+        <div class="row">
+          <div>
+            <label>User</label>
+            <select id="userId">
+              <option value="user1">user1</option>
+              <option value="user2">user2</option>
+              <option value="user3">user3</option>
+            </select>
+            <div class="small" style="margin-top:4px">Used only by "Send To Harness" (single send).</div>
+          </div>
+          <div>
+            <label>Timeout (sec)</label>
+            <input id="timeout" type="number" value="120" />
+          </div>
+        </div>
+        <div>
+          <label>Prompt for selected user (single send)</label>
+          <textarea id="prompt">Create a single-file HTML site about Nordic Eco Tourism. Output only HTML.</textarea>
+          <div class="row" style="margin-top:8px">
+            <select id="singleExpectedFormat">
+              <option value="auto">single expected: auto</option>
+              <option value="html">single expected: html</option>
+              <option value="markdown">single expected: markdown</option>
+              <option value="svg">single expected: svg</option>
+              <option value="text">single expected: text</option>
+            </select>
+            <input id="singleMaxAttempts" type="number" min="1" max="3" value="2" placeholder="single retries" />
+          </div>
+        </div>
+        <div class="grid">
+          <label>3-user batch config (editable, sent exactly as written)</label>
+          <div class="row">
+            <input id="batchUser1" value="user1" placeholder="Batch user 1 id" />
+            <input id="batchUser2" value="user2" placeholder="Batch user 2 id" />
+          </div>
+          <input id="batchUser3" value="user3" placeholder="Batch user 3 id" />
+          <div class="row">
+            <select id="batchExpected1">
+              <option value="auto">user1 expected: auto</option>
+              <option value="html" selected>user1 expected: html</option>
+              <option value="markdown">user1 expected: markdown</option>
+              <option value="svg">user1 expected: svg</option>
+              <option value="text">user1 expected: text</option>
+            </select>
+            <select id="batchExpected2">
+              <option value="auto">user2 expected: auto</option>
+              <option value="html">user2 expected: html</option>
+              <option value="markdown" selected>user2 expected: markdown</option>
+              <option value="svg">user2 expected: svg</option>
+              <option value="text">user2 expected: text</option>
+            </select>
+          </div>
+          <div class="row">
+            <select id="batchExpected3">
+              <option value="auto">user3 expected: auto</option>
+              <option value="html">user3 expected: html</option>
+              <option value="markdown">user3 expected: markdown</option>
+              <option value="svg">user3 expected: svg</option>
+              <option value="svg_and_integrate" selected>user3 expected: svg_and_integrate</option>
+              <option value="text">user3 expected: text</option>
+            </select>
+            <input id="batchMaxAttempts" type="number" min="1" max="3" value="2" placeholder="batch retries per user" />
+          </div>
+          <textarea id="promptUser1">Create a single-file HTML site about Nordic Eco Tourism. Output only HTML.</textarea>
+          <textarea id="promptUser2">Use browser/search tools to research at least 2 PDF sources about Autonomous AI Governance, then create a markdown slide deck. Output only markdown.</textarea>
+          <textarea id="promptUser3">Generate an SVG hero image and mention that it must be integrated into both site and deck. Output only SVG.</textarea>
+        </div>
+        <div class="actions">
+          <button class="btn-main" id="sendBtn">Send To Harness</button>
+          <button class="btn-ghost" id="run3Btn">Run 3-Prompt Demo</button>
+        </div>
+        <div class="actions">
+          <button class="btn-ghost" id="memoryBtn">Refresh Shared Memory</button>
+          <button class="btn-ghost" id="clearBtn">Clear Log</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="panel">
+      <h2>Execution Log</h2>
+      <div class="chatlog" id="chatlog"></div>
+      <div style="margin-top:10px" class="small">
+        Suggested sequence:
+        <br/>1) user1: create HTML site
+        <br/>2) user2: generate slide deck
+        <br/>3) user3: generate image and ask integration in site+deck
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const log = $("chatlog");
+    const apiTokenInput = $("apiToken");
+    const apiTokenStorageKey = "collab_ui_api_bearer_token";
+    const authRedirectingKey = "collab_ui_auth_redirecting";
+    let authConfig = {
+      baseUrl: "",
+      clientId: "",
+      redirectUri: "",
+      scope: "openid email profile",
+    };
+    const stagePrefix = (() => {
+      const segments = window.location.pathname.split("/").filter(Boolean);
+      return segments.length ? `/${segments[0]}` : "";
+    })();
+
+    function parseHashParams() {
+      const raw = (window.location.hash || "").replace(/^#/, "");
+      return new URLSearchParams(raw);
+    }
+
+    function getRedirectUri() {
+      return authConfig.redirectUri || `${window.location.origin}${window.location.pathname}`;
+    }
+
+    function buildAuthorizeUrl({ prompt } = {}) {
+      if (!authConfig.baseUrl || !authConfig.clientId) return "";
+      const root = authConfig.baseUrl.replace(/\/+$/, "");
+      const params = new URLSearchParams({
+        response_type: "token",
+        client_id: authConfig.clientId,
+        redirect_uri: getRedirectUri(),
+        scope: authConfig.scope || "openid email profile",
+      });
+      if (prompt) params.set("prompt", prompt);
+      return `${root}/oauth2/authorize?${params.toString()}`;
+    }
+
+    function buildLoginUrl() {
+      if (!authConfig.baseUrl || !authConfig.clientId) return "";
+      const root = authConfig.baseUrl.replace(/\/+$/, "");
+      const params = new URLSearchParams({
+        response_type: "token",
+        client_id: authConfig.clientId,
+        redirect_uri: getRedirectUri(),
+        scope: authConfig.scope || "openid email profile",
+      });
+      return `${root}/login?${params.toString()}`;
+    }
+
+    function redirectForTokenRefresh(silent = true) {
+      if (sessionStorage.getItem(authRedirectingKey) === "1") return;
+      const url = silent ? buildAuthorizeUrl({ prompt: "none" }) : buildLoginUrl();
+      if (!url) return;
+      sessionStorage.setItem(authRedirectingKey, "1");
+      window.location.assign(url);
+    }
+
+    function maskToken(token = "") {
+      if (!token) return "";
+      if (token.length <= 16) return `${token.slice(0, 4)}...${token.slice(-4)}`;
+      return `${token.slice(0, 8)}...${token.slice(-8)}`;
+    }
+
+    function persistApiToken(token) {
+      if (!token) {
+        localStorage.removeItem(apiTokenStorageKey);
+        return;
+      }
+      localStorage.setItem(apiTokenStorageKey, token);
+    }
+
+    function restoreApiTokenFromStorage() {
+      const saved = localStorage.getItem(apiTokenStorageKey) || "";
+      if (saved && !apiTokenInput.value.trim()) {
+        apiTokenInput.value = saved;
+      }
+    }
+
+    function hydrateApiTokenFromCognitoHash() {
+      const hashParams = parseHashParams();
+      const authError = hashParams.get("error") || "";
+      const authErrorDesc = hashParams.get("error_description") || "";
+      if (authError) {
+        if (authError === "login_required" || authError === "interaction_required") {
+          sessionStorage.removeItem(authRedirectingKey);
+          pushMsg("Cognito Session Expired", "Reauthenticating interactively...", false);
+          redirectForTokenRefresh(false);
+          return false;
+        }
+        pushMsg("Cognito Auth Error", `${authError}\n${authErrorDesc}`, false);
+      }
+      const tokenFromHash =
+        hashParams.get("id_token") ||
+        hashParams.get("access_token") ||
+        "";
+      if (!tokenFromHash) return false;
+
+      apiTokenInput.value = tokenFromHash;
+      persistApiToken(tokenFromHash);
+      pushMsg(
+        "Cognito Login Success",
+        `JWT token loaded from login redirect and saved locally.\ntoken=${maskToken(tokenFromHash)}`,
+        true
+      );
+
+      if (window.history?.replaceState) {
+        window.history.replaceState({}, document.title, `${window.location.pathname}${window.location.search}`);
+      } else {
+        window.location.hash = "";
+      }
+      sessionStorage.removeItem(authRedirectingKey);
+      return true;
+    }
+
+    function resolveClientUrl(url) {
+      if (!url) return url;
+      if (/^[a-z][a-z0-9+.-]*:\/\//i.test(url) || url.startsWith("//")) return url;
+      if (url.startsWith("/")) return `${stagePrefix}${url}`;
+      return url;
+    }
+
+    function pushMsg(title, body, ok = true) {
+      const box = document.createElement("div");
+      box.className = "msg";
+      box.innerHTML = `<div class="meta ${ok ? "ok" : "err"}">${title}</div><pre>${body}</pre>`;
+      log.appendChild(box);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function pushArtifactLinks(title, artifacts = []) {
+      const box = document.createElement("div");
+      box.className = "msg";
+      const links = artifacts.length
+        ? artifacts.map((a) => `<li><a href="${resolveClientUrl(a.url)}" target="_blank" rel="noopener">${a.name}</a> <span class="small">(${a.sizeBytes} bytes)</span></li>`).join("")
+        : "<li>No artifacts</li>";
+      box.innerHTML = `<div class="meta ok">${title}</div><ul>${links}</ul>`;
+      log.appendChild(box);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function formatToolCalls(toolCalls = []) {
+      if (!toolCalls.length) return "No tool calls detected in stream.";
+      return toolCalls.map((t, i) => {
+        const input = t.input ? JSON.stringify(t.input, null, 2) : (t.inputRaw || "");
+        const resources = (t.resources || []).map((r) => `- ${r.name} (${r.mimeType || "unknown"}) ${r.uri || ""}`).join("\\n");
+        return [
+          `${i + 1}. tool=${t.name} id=${t.toolUseId} status=${t.status}`,
+          `input:`,
+          input || "(empty)",
+          `resultText:`,
+          t.resultText || "(empty)",
+          `resources:`,
+          resources || "(none)"
+        ].join("\\n");
+      }).join("\\n\\n");
+    }
+
+    function formatArtifacts(artifacts = []) {
+      if (!artifacts.length) return "No artifacts captured.";
+      return artifacts.map((a, i) => `${i + 1}. ${a.name}\\nurl: ${a.url}\\npath: ${a.path}\\nsize: ${a.sizeBytes} bytes`).join("\\n\\n");
+    }
+
+    function formatUsageSnapshots(snaps = []) {
+      if (!snaps.length) return "No usage snapshots captured.";
+      return snaps.map((s, i) => {
+        const u = s.usage || {};
+        const m = s.metrics || {};
+        return `${i + 1}. inputTokens=${u.inputTokens ?? "-"} outputTokens=${u.outputTokens ?? "-"} totalTokens=${u.totalTokens ?? "-"} latencyMs=${m.latencyMs ?? "-"}`;
+      }).join("\\n");
+    }
+
+    function formatMemorySnapshot(mem) {
+      if (!mem || !mem.ok) return "Memory snapshot unavailable.";
+      return [
+        `actorId: ${mem.actorId}`,
+        `namespace: ${mem.namespace}`,
+        `records: ${(mem.records || []).length}`,
+        "",
+        ...(mem.records || []).slice(0, 20).map((r, i) => `${i + 1}. ${r.text}`)
+      ].join("\\n");
+    }
+
+    function pickArtifactByExt(artifacts = [], extensions = []) {
+      const set = new Set((extensions || []).map((e) => String(e).toLowerCase()));
+      return (artifacts || []).find((a) => {
+        const name = String(a.name || "").toLowerCase();
+        return Array.from(set).some((ext) => name.endsWith(ext));
+      }) || null;
+    }
+
+    async function pushArtifactPreview(title, artifacts = []) {
+      const pick = (artifacts || []).find((a) => {
+        const n = String(a.name || "").toLowerCase();
+        return n.endsWith(".html") || n.endsWith(".md") || n.endsWith(".svg");
+      });
+      if (!pick?.url) return;
+      try {
+        const txt = await fetch(resolveClientUrl(pick.url), { headers: buildAuthHeaders() }).then((r) => r.text());
+        pushMsg(`${title} (${pick.name})`, txt.slice(0, 6000), true);
+      } catch (err) {
+        pushMsg(`${title} Error`, String(err), false);
+      }
+    }
+
+    function buildAuthHeaders(base = {}) {
+      const headers = { ...base };
+      const token = apiTokenInput.value.trim();
+      if (token) headers.Authorization = `Bearer ${token}`;
+      return headers;
+    }
+
+    async function postJSON(url, data) {
+      const res = await fetch(resolveClientUrl(url), {
+        method: "POST",
+        headers: buildAuthHeaders({"Content-Type": "application/json"}),
+        body: JSON.stringify(data)
+      });
+      const raw = await res.text();
+      let parsed;
+      try { parsed = JSON.parse(raw); } catch (_) { parsed = { ok: false, error: `Non-JSON response (${res.status})`, raw }; }
+      if (res.status === 401 && /expired|incoming token has expired|unauthorized/i.test(`${parsed.error || ""}\n${parsed.raw || ""}`)) {
+        pushMsg("Auth Expired", "Refreshing Cognito session automatically...", false);
+        redirectForTokenRefresh(true);
+      }
+      if (!res.ok) {
+        return { ok: false, error: parsed.error || `HTTP ${res.status}`, raw };
+      }
+      return parsed;
+    }
+
+    function looksLikeOutdatedServerError(out = {}) {
+      const msg = `${out?.error || ""}\n${out?.raw || ""}`.toLowerCase();
+      return msg.includes("expected_format must be one of") && !msg.includes("svg_and_integrate");
+    }
+
+    async function getJSON(url) {
+      const res = await fetch(resolveClientUrl(url), { headers: buildAuthHeaders() });
+      const raw = await res.text();
+      let parsed;
+      try { parsed = JSON.parse(raw); } catch (_) { parsed = { ok: false, error: `Non-JSON response (${res.status})`, raw }; }
+      if (res.status === 401 && /expired|incoming token has expired|unauthorized/i.test(`${parsed.error || ""}\n${parsed.raw || ""}`)) {
+        pushMsg("Auth Expired", "Refreshing Cognito session automatically...", false);
+        redirectForTokenRefresh(true);
+      }
+      if (!res.ok) {
+        return { ok: false, error: parsed.error || `HTTP ${res.status}`, raw };
+      }
+      return parsed;
+    }
+
+    function getAsyncInvokePollingTimeoutMs() {
+      // Keep this very high so long browser/tool runs do not fail in frontend polling.
+      return 12 * 60 * 60 * 1000; // 12 hours
+    }
+
+    async function postJSONAsyncInvoke(payload, timeoutMs = getAsyncInvokePollingTimeoutMs()) {
+      const enqueue = await postJSON("/api/invoke-async", payload);
+      if (!enqueue.ok || !enqueue.jobId) return enqueue;
+
+      const startedAt = Date.now();
+      while (Date.now() - startedAt < timeoutMs) {
+        await new Promise((r) => setTimeout(r, 1500));
+        const poll = await getJSON(`/api/invoke-result?job_id=${encodeURIComponent(enqueue.jobId)}`);
+        if (!poll.ok && poll.status !== "failed") {
+          return { ok: false, error: poll.error || "invoke-result failed", raw: JSON.stringify(poll) };
+        }
+        if (poll.status === "completed") {
+          return poll.result || { ok: false, error: "missing result payload" };
+        }
+        if (poll.status === "failed") {
+          return { ok: false, error: poll.error || "invoke failed in background", raw: JSON.stringify(poll) };
+        }
+      }
+      return { ok: false, error: "Background invoke polling timeout", raw: `timeoutMs=${timeoutMs}` };
+    }
+
+    function basePayload() {
+      return {
+        harness_id: $("harnessId").value.trim(),
+        channel_id: $("channelId").value.trim(),
+        aws_profile: $("awsProfile").value.trim(),
+        aws_region: $("awsRegion").value.trim(),
+      };
+    }
+
+    $("sendBtn").onclick = async () => {
+      const payload = {
+        ...basePayload(),
+        user_id: $("userId").value,
+        prompt: $("prompt").value,
+        timeout_seconds: Number($("timeout").value || 40),
+        expected_format: $("singleExpectedFormat").value,
+        max_attempts: Number($("singleMaxAttempts").value || 1),
+      };
+      pushMsg("Sending...", JSON.stringify(payload, null, 2), true);
+      try {
+        const out = await postJSONAsyncInvoke(payload, getAsyncInvokePollingTimeoutMs());
+        if (!out.ok) return pushMsg("Invoke Error", `${out.error || "Unknown error"}\n\n${out.raw || ""}`, false);
+        pushMsg(
+          `OK | ${out.harnessName} | ${out.sessionId}`,
+          `actorId: ${out.actorId}\nnamespace: ${out.namespace}\nawsProfile: ${out.awsProfile}\nawsRegion: ${out.awsRegion}\nrunId: ${out.runId}\nstarted: ${out.invokeStartedAt}\nfinished: ${out.invokeFinishedAt}\ndurationMs: ${out.durationMs}\ntraceEvents: ${out.traceEventsCount}\nexpectedFormat: ${out.expectedFormat}\nvalidation: ${JSON.stringify(out.validation || {})}\nattempts: ${JSON.stringify(out.attempts || [])}\ntraceFile: ${out.traceFile?.url || "-"}`,
+          true
+        );
+        pushMsg("Invoke Prompt", out.prompt || "(empty)", true);
+        pushMsg("Invoke Tool Calls", formatToolCalls(out.toolCalls || []), true);
+        pushMsg("Invoke Artifacts", formatArtifacts(out.artifacts || []), true);
+        pushArtifactLinks("Invoke Artifact Links", out.artifacts || []);
+        pushMsg("Invoke Final Response", out.response || "(empty response)", true);
+      } catch (err) {
+        pushMsg("Invoke Error", String(err), false);
+      }
+    };
+
+    $("run3Btn").onclick = async () => {
+      const batchUser1 = $("batchUser1").value.trim();
+      const batchUser2 = $("batchUser2").value.trim();
+      const batchUser3 = $("batchUser3").value.trim();
+      const ids = [batchUser1, batchUser2, batchUser3];
+      if (ids.some((x) => !x)) {
+        pushMsg("Run-Three Error", "Batch user IDs are required (user1/user2/user3 fields).", false);
+        return;
+      }
+      if (new Set(ids).size !== ids.length) {
+        pushMsg("Run-Three Error", "Batch user IDs must be unique.", false);
+        return;
+      }
+      const payload = {
+        ...basePayload(),
+        max_attempts: Number($("batchMaxAttempts").value || 1),
+        users: {
+          user1: batchUser1,
+          user2: batchUser2,
+          user3: batchUser3
+        },
+        expected: {
+          user1: $("batchExpected1").value,
+          user2: $("batchExpected2").value,
+          user3: $("batchExpected3").value
+        },
+        prompts: {
+          user1: $("promptUser1").value,
+          user2: $("promptUser2").value,
+          user3: $("promptUser3").value
+        }
+      };
+      pushMsg("Running 3-prompt demo...", JSON.stringify(payload, null, 2), true);
+      try {
+        const users = [
+          { id: payload.users.user1, prompt: payload.prompts.user1, expected: payload.expected.user1 },
+          { id: payload.users.user2, prompt: payload.prompts.user2, expected: payload.expected.user2 },
+          { id: payload.users.user3, prompt: payload.prompts.user3, expected: payload.expected.user3 }
+        ];
+        const batchRunId = `run-batch-${Date.now()}-${Math.random().toString(16).slice(2, 10)}`;
+        const results = [];
+        const failures = [];
+        const runStartedAt = new Date().toISOString();
+        const memorySnapshots = [];
+        const beforeQ = new URLSearchParams(basePayload()).toString();
+        const beforeMem = await getJSON(`/api/memory?${beforeQ}`);
+        memorySnapshots.push({ stage: "before-run", data: beforeMem });
+        if (beforeMem.ok) pushMsg("Memory Before Run", formatMemorySnapshot(beforeMem), true);
+        for (const u of users) {
+          const runtimeExpectedFormat = (u.expected === "svg_and_integrate") ? "svg" : u.expected;
+          pushMsg(
+            `Invoking harness now -> ${u.id}`,
+            `timestamp=${new Date().toISOString()}\nchannel=${payload.channel_id}\nregion=${payload.aws_region}\nprofile=${payload.aws_profile || "(default-chain)"}\ntimeoutSeconds=${Number($("timeout").value || 120)}\nexpectedFormat=${u.expected}\nruntimeExpectedFormat=${runtimeExpectedFormat}\nmaxAttempts=${payload.max_attempts}\nprompt=${u.prompt}`,
+            true
+          );
+          const invokePayload = {
+            ...basePayload(),
+            run_id: batchRunId,
+            user_id: u.id,
+            prompt: u.prompt,
+            expected_format: runtimeExpectedFormat,
+            max_attempts: payload.max_attempts,
+            timeout_seconds: Number($("timeout").value || 40),
+            required_tool_calls: u.id === payload.users.user2 ? 1 : 0,
+            required_tool_name_contains: u.id === payload.users.user2 ? ["browser"] : [],
+          };
+          const out = await postJSONAsyncInvoke(invokePayload, getAsyncInvokePollingTimeoutMs());
+          if (!out.ok) {
+            failures.push({ user: u.id, error: out.error || "Unknown error", raw: out.raw || "" });
+            pushMsg(`Run-Three Error (${u.id})`, `${out.error || "Unknown error"}\n\n${out.raw || ""}`, false);
+            if (looksLikeOutdatedServerError(out)) {
+              pushMsg(
+                "Server Version Mismatch",
+                "Running server does not support svg_and_integrate. Restart app.py in this worktree and hard-refresh browser.",
+                false
+              );
+            }
+            continue;
+          }
+          const finalOut = out;
+          if (!finalOut.validation?.valid) {
+            failures.push({
+              user: u.id,
+              error: "validation failed",
+              raw: JSON.stringify(finalOut.validation || {}),
+            });
+            pushMsg(`Run-Three Validation Error (${u.id})`, JSON.stringify(finalOut.validation || {}, null, 2), false);
+            continue;
+          }
+          results.push(finalOut);
+          pushMsg(
+            `${u.id} execution`,
+            `sessionId: ${finalOut.sessionId}\nactorId: ${finalOut.actorId}\nnamespace: ${finalOut.namespace}\nstarted: ${finalOut.invokeStartedAt}\nfinished: ${finalOut.invokeFinishedAt}\ndurationMs: ${finalOut.durationMs}\ntraceEvents: ${finalOut.traceEventsCount}\nexpectedFormat: ${finalOut.expectedFormat}\nvalidation: ${JSON.stringify(finalOut.validation || {})}\nattempts: ${JSON.stringify(finalOut.attempts || [])}\ntraceFile: ${finalOut.traceFile?.url || "-"}`,
+            true
+          );
+          pushMsg(`${u.id} tools`, formatToolCalls(finalOut.toolCalls || []), true);
+          pushMsg(`${u.id} usage snapshots`, formatUsageSnapshots(finalOut.usageSnapshots || []), true);
+          pushMsg(`${u.id} artifacts`, formatArtifacts(finalOut.artifacts || []), true);
+          pushArtifactLinks(`${u.id} artifact links`, finalOut.artifacts || []);
+          await pushArtifactPreview(`${u.id} artifact preview`, finalOut.artifacts || []);
+          pushMsg(`${u.id} final response`, finalOut.response || "(empty)", true);
+
+          const stepQ = new URLSearchParams(basePayload()).toString();
+          const stepMem = await getJSON(`/api/memory?${stepQ}`);
+          memorySnapshots.push({ stage: `after-${u.id}`, data: stepMem });
+          if (stepMem.ok) pushMsg(`Memory After ${u.id}`, formatMemorySnapshot(stepMem), true);
+        }
+
+        if (results.length) {
+          const byUser = {};
+          for (const res of results) {
+            const sid = String(res.sessionId || "");
+            const key = sid.split("-")[0];
+            if (key) byUser[key] = res;
+          }
+          const r1 = byUser[payload.users.user1];
+          const r2 = byUser[payload.users.user2];
+          const r3 = byUser[payload.users.user3];
+          const htmlArtifact = pickArtifactByExt(r1?.artifacts || [], [".html"]);
+          const mdArtifact = pickArtifactByExt(r2?.artifacts || [], [".md"]);
+          const svgArtifact = pickArtifactByExt(r3?.artifacts || [], [".svg"]);
+
+          const canIntegrateHtml = Boolean(htmlArtifact && svgArtifact);
+          const canIntegrateMd = Boolean(mdArtifact && svgArtifact);
+          if (!canIntegrateHtml && !canIntegrateMd) {
+            pushMsg(
+              "Integration Skipped",
+              "Not enough artifacts to integrate (requires at least HTML+SVG or Markdown+SVG).",
+              false
+            );
+          } else {
+
+          pushMsg(
+            "Integration Stage",
+            `runId=${batchRunId}\nhtml=${htmlArtifact?.url || "-"}\nmarkdown=${mdArtifact?.url || "-"}\nsvg=${svgArtifact?.url || "-"}`,
+            true
+          );
+
+          const integrationOut = await postJSON("/api/integrate-run", {
+            channel_id: payload.channel_id,
+            run_id: batchRunId,
+            html_artifact_url: canIntegrateHtml ? (htmlArtifact?.url || null) : null,
+            markdown_artifact_url: canIntegrateMd ? (mdArtifact?.url || null) : null,
+            svg_artifact_url: svgArtifact?.url || null,
+            overwrite_source_artifacts: payload.expected.user3 === "svg_and_integrate",
+          });
+
+          if (integrationOut.ok) {
+            const integrated = integrationOut.integratedArtifacts || [];
+            const integratedHtml = pickArtifactByExt(integrated, [".html"]);
+            const integratedMd = pickArtifactByExt(integrated, [".md"]);
+            const requiresIntegrated = payload.expected.user3 === "svg_and_integrate";
+            const integrationValid = !requiresIntegrated || (Boolean(integratedHtml) && Boolean(integratedMd));
+
+            pushMsg(
+              "Integration Result",
+              [
+                (integrationOut.notes || []).length ? (integrationOut.notes || []).join("\n") : "Integrated artifacts created.",
+                (integrationOut.overwrittenSourceArtifacts || []).length
+                  ? `overwroteSourceArtifacts=${(integrationOut.overwrittenSourceArtifacts || []).map((x) => x.url).join(", ")}`
+                  : "overwroteSourceArtifacts=none",
+                `contract=user3:${payload.expected.user3}`,
+                `integrationValid=${integrationValid}`,
+                `integratedHtml=${integratedHtml?.url || "-"}`,
+                `integratedMarkdown=${integratedMd?.url || "-"}`
+              ].join("\n"),
+              integrationValid
+            );
+            pushMsg("Integrated Artifacts", formatArtifacts(integrationOut.integratedArtifacts || []), true);
+            pushArtifactLinks("Integrated Artifact Links", integrationOut.integratedArtifacts || []);
+            await pushArtifactPreview("Integrated Site Preview", integrationOut.integratedArtifacts || []);
+            if ((integrationOut.overwrittenSourceArtifacts || []).length) {
+              pushMsg(
+                "Source Artifacts Updated",
+                JSON.stringify(integrationOut.overwrittenSourceArtifacts || [], null, 2),
+                true
+              );
+            }
+            if (r1 && integratedHtml) {
+              r1.artifacts = [...(r1.artifacts || []), {
+                ...integratedHtml,
+                name: `${integratedHtml.name} (integration output)`,
+              }];
+            }
+            if (r2 && integratedMd) {
+              r2.artifacts = [...(r2.artifacts || []), {
+                ...integratedMd,
+                name: `${integratedMd.name} (integration output)`,
+              }];
+            }
+            if (!integrationValid) {
+              failures.push({
+                user: users[2]?.id || "user3",
+                error: "integration contract failed",
+                raw: "user3 expected svg_and_integrate but integrated html/md artifacts were not both generated",
+              });
+              pushMsg(
+                "Integration Contract Error",
+                "user3 expected svg_and_integrate but integrated html/md artifacts were not both generated",
+                false
+              );
+            }
+          } else {
+            pushMsg("Integration Error", `${integrationOut.error || "Unknown error"}\n\n${integrationOut.raw || ""}`, false);
+            if (payload.expected.user3 === "svg_and_integrate") {
+              failures.push({
+                user: users[2]?.id || "user3",
+                error: "integration stage failed",
+                raw: integrationOut.error || "Unknown error",
+              });
+            }
+          }
+          }
+        }
+
+        const q = new URLSearchParams(basePayload()).toString();
+        const mem = await getJSON(`/api/memory?${q}`);
+        if (mem.ok) {
+          const firstOk = results[0];
+          pushMsg(
+            "3-prompt demo completed",
+            `sessions: ${results.map((r) => r.sessionId).join(", ") || "-"}\nactorId: ${firstOk?.actorId || "-"}\nnamespace: ${firstOk?.namespace || "-"}\nmemoryRecords: ${mem.records.length}\nfailures: ${failures.length}`,
+            true
+          );
+          pushMsg(
+            "Shared Memory Snapshot",
+            `actorId: ${mem.actorId}\nnamespace: ${mem.namespace}\nrecords: ${mem.records.length}\n\n` +
+              mem.records.map((r, i) => `${i + 1}. ${r.text}`).join("\n"),
+            true
+          );
+          if (failures.length) {
+            pushMsg(
+              "Run-Three Failure Summary",
+              failures.map((f, i) => `${i + 1}. ${f.user}\nerror: ${f.error}`).join("\n\n"),
+              false
+            );
+          }
+        } else {
+          pushMsg("Memory Error", `${mem.error || "Unknown error"}\n\n${mem.raw || ""}`, false);
+        }
+
+        const runEndedAt = new Date().toISOString();
+        const executionReport = {
+          runStartedAt,
+          runEndedAt,
+          harnessId: payload.harness_id,
+          channelId: payload.channel_id,
+          awsProfile: payload.aws_profile || "(default-chain)",
+          awsRegion: payload.aws_region,
+          prompts: payload.prompts,
+          requestedUsers: payload.users,
+          expectedFormats: payload.expected,
+          maxAttempts: payload.max_attempts,
+          perUser: results.map((r) => ({
+            user: (r.sessionId || "").split("-")[0] || "unknown",
+            sessionId: r.sessionId,
+            actorId: r.actorId,
+            namespace: r.namespace,
+            invokeStartedAt: r.invokeStartedAt,
+            invokeFinishedAt: r.invokeFinishedAt,
+            durationMs: r.durationMs,
+            traceFile: r.traceFile,
+            tools: (r.toolCalls || []).map((t) => ({ name: t.name, status: t.status, toolUseId: t.toolUseId })),
+            artifacts: (r.artifacts || []).map((a) => ({ name: a.name, url: a.url, sizeBytes: a.sizeBytes })),
+            finalResponsePreview: String(r.response || "").slice(0, 500)
+          })),
+          failures,
+          memoryTimeline: memorySnapshots.map((m) => ({
+            stage: m.stage,
+            ok: m.data?.ok || false,
+            actorId: m.data?.actorId || "",
+            namespace: m.data?.namespace || "",
+            recordsCount: (m.data?.records || []).length
+          }))
+        };
+        pushMsg("Execution Report JSON", JSON.stringify(executionReport, null, 2), true);
+      } catch (err) {
+        pushMsg("Run-Three Error", String(err), false);
+      }
+    };
+
+    $("memoryBtn").onclick = async () => {
+      const q = new URLSearchParams(basePayload()).toString();
+      try {
+        const out = await getJSON(`/api/memory?${q}`);
+        if (!out.ok) return pushMsg("Memory Error", `${out.error || "Unknown error"}\n\n${out.raw || ""}`, false);
+        pushMsg(
+          "Shared Memory Snapshot",
+          `actorId: ${out.actorId}\nnamespace: ${out.namespace}\nawsProfile: ${out.awsProfile}\nawsRegion: ${out.awsRegion}\nrecords: ${out.records.length}\n\n` +
+          out.records.map((r, i) => `${i+1}. ${r.text}`).join("\n"),
+          true
+        );
+      } catch (err) {
+        pushMsg("Memory Error", String(err), false);
+      }
+    };
+
+    $("clearBtn").onclick = () => { log.innerHTML = ""; };
+
+    async function refreshHealth() {
+      if (!apiTokenInput.value.trim()) {
+        pushMsg(
+          "Auth Token Required",
+          "Set API Bearer Token first (Cognito JWT) to run /api/health and other API actions.",
+          false
+        );
+        return;
+      }
+      const q = new URLSearchParams({
+        aws_profile: $("awsProfile").value.trim(),
+        aws_region: $("awsRegion").value.trim()
+      }).toString();
+      const h = await getJSON(`/api/health?${q}`);
+      if (!h.ok) return pushMsg("Server Health Error", JSON.stringify(h, null, 2), false);
+      if (h.authConfig && typeof h.authConfig === "object") {
+        authConfig = {
+          ...authConfig,
+          ...h.authConfig,
+        };
+      }
+      const id = h.identity || {};
+      pushMsg(
+        "Server Ready",
+        `region=${h.region}\nprofile=${h.profile}\ndefaultHarness=${h.defaultHarnessId}\nserverBuild=${h.serverBuild || "unknown"}\nsupportedExpectedFormats=${JSON.stringify(h.supportedExpectedFormats || [])}\nauthenticated=${id.authenticated}\naccount=${id.account || "-"}\narn=${id.arn || "-"}\nauthError=${id.error || "-"}`,
+        Boolean(id.authenticated)
+      );
+      const formats = h.supportedExpectedFormats || [];
+      if (!formats.includes("svg_and_integrate")) {
+        pushMsg(
+          "Server Warning",
+          "Server is outdated for this UI contract (missing svg_and_integrate). Restart app.py from current worktree.",
+          false
+        );
+      }
+    }
+
+    $("awsProfile").addEventListener("change", refreshHealth);
+    $("awsRegion").addEventListener("change", refreshHealth);
+    apiTokenInput.addEventListener("input", () => {
+      persistApiToken(apiTokenInput.value.trim());
+    });
+    apiTokenInput.addEventListener("change", refreshHealth);
+    restoreApiTokenFromStorage();
+    const hasFreshLoginToken = hydrateApiTokenFromCognitoHash();
+    if (hasFreshLoginToken) {
+      refreshHealth();
+    }
+    refreshHealth();
+  </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a2e;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#2a4858;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3a4a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="auroraGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#00cc66;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#00ff88;stop-opacity:0.2" />
+    </linearGradient>
+    
+    <linearGradient id="auroraPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a2be2;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:#9932cc;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#8a2be2;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c3e50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a252f;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="1200" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- Stars -->
+  <circle cx="150" cy="80" r="1" fill="white" opacity="0.8"/>
+  <circle cx="300" cy="60" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="450" cy="90" r="1" fill="white" opacity="0.7"/>
+  <circle cx="600" cy="70" r="1" fill="white" opacity="0.8"/>
+  <circle cx="750" cy="50" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="900" cy="85" r="1" fill="white" opacity="0.6"/>
+  <circle cx="1050" cy="65" r="1" fill="white" opacity="0.8"/>
+  
+  <!-- Aurora Borealis -->
+  <path d="M0,120 Q200,80 400,100 T800,90 Q1000,85 1200,95 L1200,200 Q1000,180 800,190 T400,200 Q200,180 0,220 Z" fill="url(#auroraGreen)" filter="url(#glow)"/>
+  
+  <path d="M0,160 Q300,130 600,140 T1200,135 L1200,240 Q900,220 600,230 T0,260 Z" fill="url(#auroraPurple)" filter="url(#glow)"/>
+  
+  <!-- Mountains -->
+  <path d="M0,400 L200,300 L400,350 L600,280 L800,320 L1000,260 L1200,300 L1200,600 L0,600 Z" fill="url(#mountainGradient)"/>
+  
+  <!-- Modern Travel UI Elements -->
+  <!-- Search Bar -->
+  <rect x="100" y="450" width="400" height="60" rx="30" fill="rgba(255,255,255,0.95)" stroke="rgba(0,0,0,0.1)" stroke-width="1"/>
+  <text x="130" y="485" font-family="Arial, sans-serif" font-size="16" fill="#666">Search Nordic destinations...</text>
+  <circle cx="460" cy="480" r="20" fill="#00cc66"/>
+  <path d="M450,470 L470,490 M470,470 L450,490" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Floating Cards -->
+  <rect x="600" y="380" width="180" height="120" rx="12" fill="rgba(255,255,255,0.9)" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.15))"/>
+  <rect x="615" y="395" width="150" height="60" rx="8" fill="#e8f5e8"/>
+  <text x="625" y="415" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2c3e50">Northern Lights Tour</text>
+  <text x="625" y="435" font-family="Arial, sans-serif" font-size="10" fill="#666">3 days • Tromsø</text>
+  <text x="625" y="450" font-family="Arial, sans-serif" font-size="10" fill="#00cc66">Eco-certified</text>
+  <text x="625" y="480" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">€299</text>
+  
+  <rect x="850" y="420" width="180" height="120" rx="12" fill="rgba(255,255,255,0.9)" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.15))"/>
+  <rect x="865" y="435" width="150" height="60" rx="8" fill="#e8f0ff"/>
+  <text x="875" y="455" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2c3e50">Fjord Adventure</text>
+  <text x="875" y="475" font-family="Arial, sans-serif" font-size="10" fill="#666">5 days • Lofoten</text>
+  <text x="875" y="490" font-family="Arial, sans-serif" font-size="10" fill="#00cc66">Carbon neutral</text>
+  <text x="875" y="520" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">€449</text>
+  
+  <!-- Navigation Dots -->
+  <circle cx="690" cy="530" r="4" fill="#00cc66"/>
+  <circle cx="710" cy="530" r="4" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="730" cy="530" r="4" fill="rgba(255,255,255,0.5)"/>
+  
+  <!-- Eco Badge -->
+  <circle cx="1050" cy="450" r="35" fill="rgba(0,204,102,0.9)"/>
+  <path d="M1035,445 L1045,455 L1065,435" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1050" y="475" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">ECO</text>
+</svg>

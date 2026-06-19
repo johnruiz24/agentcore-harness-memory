@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-05-04T14:12:32.272578+00:00",
+  "harness": {
+    "id": "Enterprise_ResearchOps_IAM-qdm88SEkO2",
+    "name": "Enterprise_ResearchOps_IAM",
+    "arn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:harness/Enterprise_ResearchOps_IAM-qdm88SEkO2"
+  },
+  "collaboration": {
+    "channel_actor": "channel-cloud-live-0504b",
+    "shared_namespace": "/semantic/channel-cloud-live-0504b/",
+    "sessions": {
+      "user1": "u1-ae04268790374118bd8d4e2fd273f498",
+      "user2": "u2-f31a72a5f3924dcaa3a69083234d9d53",
+      "user3": "u3-9db4f23381e74c219e42889c3a965931"
+    }
+  },
+  "memory": {
+    "memoryId": "HarnessGlobalMemory-n2pkkh9O4R",
+    "semanticStrategyId": "semantic_strategy-dKMw6938B4",
+    "write_user12": {
+      "ResponseMetadata": {
+        "RequestId": "76106f4d-e6e5-4afe-a97a-8181c5b5802c",
+        "HTTPStatusCode": 201,
+        "HTTPHeaders": {
+          "date": "Mon, 04 May 2026 14:11:45 GMT",
+          "content-type": "application/json",
+          "content-length": "286",
+          "connection": "keep-alive",
+          "x-amzn-requestid": "76106f4d-e6e5-4afe-a97a-8181c5b5802c"
+        },
+        "RetryAttempts": 0
+      },
+      "successfulRecords": [
+        {
+          "memoryRecordId": "mem-27aa6342-6a66-4b39-a18c-d9b7b760f7ea",
+          "status": "SUCCEEDED",
+          "requestIdentifier": "rec-f38a37732477"
+        },
+        {
+          "memoryRecordId": "mem-6d77b817-0d96-42c3-a775-e65cf367482e",
+          "status": "SUCCEEDED",
+          "requestIdentifier": "rec-113f1ef512b2"
+        }
+      ],
+      "failedRecords": []
+    },
+    "write_user3": {
+      "ResponseMetadata": {
+        "RequestId": "a64b2757-5b8a-4b1c-a20e-47857508a4ca",
+        "HTTPStatusCode": 201,
+        "HTTPHeaders": {
+          "date": "Mon, 04 May 2026 14:12:18 GMT",
+          "content-type": "application/json",
+          "content-length": "286",
+          "connection": "keep-alive",
+          "x-amzn-requestid": "a64b2757-5b8a-4b1c-a20e-47857508a4ca"
+        },
+        "RetryAttempts": 0
+      },
+      "successfulRecords": [
+        {
+          "memoryRecordId": "mem-ca1e9ccd-e6c9-4d29-a315-2d00f75b4183",
+          "status": "SUCCEEDED",
+          "requestIdentifier": "rec-ea8c52850d8e"
+        },
+        {
+          "memoryRecordId": "mem-8092bf41-20ae-4ec9-b1a6-9ff10de6a6dc",
+          "status": "SUCCEEDED",
+          "requestIdentifier": "rec-6f3126a8af39"
+        }
+      ],
+      "failedRecords": []
+    },
+    "retrieval_before_user3": [
+      {
+        "memoryRecordId": "mem-3e7c5b03-bdd2-4d42-8039-075332c7016b",
+        "score": 0.35167387,
+        "text": "The user is USER_1 in a collaborative workspace.",
+        "namespaces": [
+          "/semantic/channel-cloud-live-0504b/"
+        ]
+      }
+    ],
+    "retrieval_final": [
+      {
+        "memoryRecordId": "mem-3e7c5b03-bdd2-4d42-8039-075332c7016b",
+        "score": 0.40133885,
+        "text": "The user is USER_1 in a collaborative workspace.",
+        "namespaces": [
+          "/semantic/channel-cloud-live-0504b/"
+        ]
+      },
+      {
+        "memoryRecordId": "mem-27aa6342-6a66-4b39-a18c-d9b7b760f7ea",
+        "score": 0.36809593,
+        "text": "USER1_OUTPUT path=site.html topic=Nordic Eco Tourism",
+        "namespaces": [
+          "/semantic/channel-cloud-live-0504b/"
+        ]
+      },
+      {
+        "memoryRecordId": "mem-6d77b817-0d96-42c3-a775-e65cf367482e",
+        "score": 0.36314642,
+        "text": "USER2_OUTPUT path=deck.md topic=Autonomous AI Governance",
+        "namespaces": [
+          "/semantic/channel-cloud-live-0504b/"
+        ]
+      }
+    ],
+    "namespace_records_count": 6,
+    "missing_markers": []
+  },
+  "artifacts": {
+    "site": "02-use-cases/04-collaborative-multi-user/artifacts/site.html",
+    "deck": "02-use-cases/04-collaborative-multi-user/artifacts/deck.md",
+    "image": "02-use-cases/04-collaborative-multi-user/artifacts/hero.svg"
+  },
+  "raw_model_outputs": {
+    "user1": "I'll create a complete single-file HTML landing page about Nordic Eco Tourism. Let me use the code interpreter to generate this for you.",
+    "user2": "# Autonomous AI Governance\n## A Framework for Self-Regulating AI Systems\n\n---\n\n## Executive Summary\n\n- **Definition**: Autonomous AI Governance refers to AI systems capable of self-regulation, compliance monitoring, and adaptive policy enforcement\n- **Key Challenge**: Balancing innovation velocity with risk management and regulatory compliance\n- **Strategic Imperative**: Organizations need governance frameworks that scale with AI deployment complexity\n- **Outcome**: Sustainable AI operations with built-in accountability and transparency\n\n---\n\n## Current State of AI Governance\n\n### Traditional Governance Limitations\n- Manual oversight processes don't scale with AI deployment velocity\n- Static policies fail to adapt to evolving AI capabilities\n- Reactive compliance approaches create operational bottlenecks\n- Siloed governance creates inconsistent risk management\n\n### Market Drivers\n- Regulatory pressure (EU AI Act, NIST AI RMF, sector-specific requirements)\n- Enterprise risk management demands\n- Stakeholder accountability expectations\n- Competitive advantage through responsible AI\n\n---\n\n## Autonomous AI Governance Framework\n\n### Core Components\n\n#### 1. Self-Monitoring Systems\n- Real-time performance tracking\n- Bias detection and mitigation\n- Drift monitoring and alerting\n- Anomaly detection in AI behavior\n\n#### 2. Adaptive Policy Engine\n- Dynamic rule adjustment based on context\n- Risk-based decision making\n- Automated compliance checking\n- Policy version control and audit trails\n\n#### 3. Automated Remediation\n- Self-correcting mechanisms\n- Escalation protocols\n- Rollback ca",
+    "user3": "<svg viewBox=\"0 0 1200 600\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <linearGradient id=\"skyGradient\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\">\n      <stop offset=\"0%\" style=\"stop-color:#0a0a2e;stop-opacity:1\" />\n      <stop offset=\"30%\" style=\"stop-color:#16213e;stop-opacity:1\" />\n      <stop offset=\"70%\" style=\"stop-color:#1a365d;stop-opacity:1\" />\n      <stop offset=\"100%\" style=\"stop-color:#2d3748;stop-opacity:1\" />\n    </linearGradient>\n    \n    <linearGradient id=\"aurora1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" style=\"stop-color:#00ff88;stop-opacity:0\" />\n      <stop offset=\"20%\" style=\"stop-color:#00ff88;stop-opacity:0.6\" />\n      <stop offset=\"40%\" style=\"stop-color:#00d4ff;stop-opacity:0.8\" />\n      <stop offset=\"60%\" style=\"stop-color:#8b5cf6;stop-opacity:0.7\" />\n      <stop offset=\"80%\" style=\"stop-color:#f59e0b;stop-opacity:0.5\" />\n      <stop offset=\"100%\" style=\"stop-color:#f59e0b;stop-opacity:0\" />\n    </linearGradient>\n    \n    <linearGradient id=\"aurora2\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" style=\"stop-color:#8b5cf6;stop-opacity:0\" />\n      <stop offset=\"30%\" style=\"stop-color:#8b5cf6;stop-opacity:0.4\" />\n      <stop offset=\"50%\" style=\"stop-color:#00d4ff;stop-opacity:0.6\" />\n      <stop offset=\"70%\" style=\"stop-color:#00ff88;stop-opacity:0.5\" />\n      <stop offset=\"100%\" style=\"stop-color:#00ff88;stop-opacity:0\" />\n    </linearGradient>\n    \n    <filter id=\"glow\">\n      <feGaussianBlur stdDeviation=\"3\" result=\"coloredBlur\"/>\n      <feMerge> \n        <feMergeNode in=\"coloredBlur\"/>\n        <feMergeNode in=\"SourceG"
+  }
+}

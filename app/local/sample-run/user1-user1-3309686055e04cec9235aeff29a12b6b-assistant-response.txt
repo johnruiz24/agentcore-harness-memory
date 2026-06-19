@@ -1,0 +1,556 @@
+I'll create a comprehensive single-file HTML site about Nordic Eco Tourism with modern styling and structure.```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordic Eco Tourism - Sustainable Adventures in the North</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2c5530;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #27ae60;
+        }
+        
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23034f84" width="1200" height="600"/><polygon fill="%23ffffff" opacity="0.1" points="0,600 400,200 800,400 1200,100 1200,600"/><polygon fill="%23ffffff" opacity="0.05" points="0,600 300,300 600,500 900,200 1200,400 1200,600"/></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+        }
+        
+        .cta-button:hover {
+            background: #219a52;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+        }
+        
+        .section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .section:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c5530;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .destination {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .destination:hover {
+            transform: translateY(-5px);
+        }
+        
+        .destination-image {
+            height: 200px;
+            background: linear-gradient(45deg, #27ae60, #2ecc71);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        
+        .destination-content {
+            padding: 1.5rem;
+        }
+        
+        .destination h3 {
+            color: #2c5530;
+            margin-bottom: 1rem;
+        }
+        
+        .sustainability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .sustainability-item {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .sustainability-item h3 {
+            color: #27ae60;
+            margin-bottom: 1rem;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .stat {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #27ae60;
+            display: block;
+        }
+        
+        .stat-label {
+            color: #7f8c8d;
+            margin-top: 0.5rem;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            color: #27ae60;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #27ae60;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">🌲 Nordic Eco</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#sustainability">Sustainability</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Nordic Eco Tourism</h1>
+            <p>Discover the pristine wilderness of Scandinavia through sustainable travel experiences that preserve nature for future generations</p>
+            <a href="#destinations" class="cta-button">Explore Destinations</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Nordic Eco Tourism?</h2>
+            <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto 2rem;">Experience the breathtaking beauty of the Nordic countries while supporting local communities and protecting fragile ecosystems through responsible tourism practices.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Carbon Neutral Travel</h3>
+                    <p>All our tours are designed to minimize environmental impact with carbon offset programs and sustainable transportation options.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🏔️</div>
+                    <h3>Pristine Wilderness</h3>
+                    <p>Access remote locations and untouched landscapes while following strict Leave No Trace principles to preserve natural beauty.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Local Communities</h3>
+                    <p>Support indigenous Sami culture and local businesses through authentic experiences and fair-trade partnerships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="section">
+        <div class="container">
+            <h2 class="section-title">Sustainable Destinations</h2>
+            
+            <div class="destinations">
+                <div class="destination">
+                    <div class="destination-image">🇳🇴 Norway</div>
+                    <div class="destination-content">
+                        <h3>Norwegian Fjords</h3>
+                        <p>Experience the dramatic landscapes of Geiranger and Nærøyfjord UNESCO World Heritage sites through eco-friendly boat tours and hiking expeditions.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>Electric fjord cruises</li>
+                            <li>Sustainable hiking lodges</li>
+                            <li>Northern Lights viewing</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="destination">
+                    <div class="destination-image">🇸🇪 Sweden</div>
+                    <div class="destination-content">
+                        <h3>Swedish Lapland</h3>
+                        <p>Discover the Arctic wilderness of Lapland with dog sledding, reindeer herding experiences, and stays in eco-certified ice hotels.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>Sami cultural experiences</li>
+                            <li>Sustainable ice hotels</li>
+                            <li>Wildlife photography tours</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="destination">
+                    <div class="destination-image">🇫🇮 Finland</div>
+                    <div class="destination-content">
+                        <h3>Finnish Forests</h3>
+                        <p>Immerse yourself in Finland's vast boreal forests with forest bathing sessions, sustainable cabin stays, and wildlife observation.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>Forest wellness retreats</li>
+                            <li>Sustainable log cabins</li>
+                            <li>Brown bear watching</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="destination">
+                    <div class="destination-image">🇮🇸 Iceland</div>
+                    <div class="destination-content">
+                        <h3>Icelandic Highlands</h3>
+                        <p>Explore geothermal wonders and volcanic landscapes while staying in geothermal-powered accommodations and supporting renewable energy.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>Geothermal spa experiences</li>
+                            <li>Renewable energy tours</li>
+                            <li>Glacier conservation programs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustainability" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Sustainability Commitment</h2>
+            
+            <div class="sustainability-grid">
+                <div class="sustainability-item">
+                    <h3>🌱 Environmental Protection</h3>
+                    <p>We partner with local conservation organizations to protect Nordic ecosystems and wildlife habitats through responsible tourism practices.</p>
+                </div>
+                
+                <div class="sustainability-item">
+                    <h3>♻️ Circular Economy</h3>
+                    <p>Supporting local businesses that embrace circular economy principles, from zero-waste accommodations to locally-sourced organic meals.</p>
+                </div>
+                
+                <div class="sustainability-item">
+                    <h3>🚲 Green Transportation</h3>
+                    <p>Promoting electric vehicles, cycling tours, and public transportation to minimize carbon footprint while exploring Nordic destinations.</p>
+                </div>
+                
+                <div class="sustainability-item">
+                    <h3>🏘️ Community Impact</h3>
+                    <p>Ensuring tourism benefits reach local communities through fair wages, cultural preservation, and sustainable development initiatives.</p>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <div class="stat-label">Carbon Neutral Tours</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">85%</span>
+                    <div class="stat-label">Local Suppliers</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <div class="stat-label">Conservation Partners</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">25k</span>
+                    <div class="stat-label">Trees Planted</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: #27ae60; color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: white; margin-bottom: 1rem;">Ready for Your Nordic Adventure?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Join thousands of eco-conscious travelers discovering the magic of sustainable Nordic tourism</p>
+            <a href="#contact" class="cta-button" style="background: white; color: #27ae60;">Plan Your Journey</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <a href="mailto:info@nordicecotravel.com">info@nordicecotravel.com</a>
+                    <a href="tel:+47-123-456-789">+47 123 456 789</a>
+                    <p>Oslo, Norway</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <a href="#">Norwegian Fjords</a>
+                    <a href="#">Swedish Lapland</a>
+                    <a href="#">Finnish Forests</a>
+                    <a href="#">Icelandic Highlands</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Sustainability</h3>
+                    <a href="#">Carbon Offset Program</a>
+                    <a href="#">Conservation Partners</a>
+                    <a href="#">Community Impact</a>
+                    <a href="#">Sustainability Report</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #34495e; padding-top: 2rem; margin-top: 2rem;">
+                <p>&copy; 2024 Nordic Eco Tourism. All rights reserved. | Committed to sustainable travel and environmental protection.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background change on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+        // Animate stats on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const finalValue = stat.textContent;
+                        stat.textContent = '0';
+                        
+                        const increment = () => {
+                            const current = parseInt(stat.textContent);
+                            const target = parseInt(finalValue);
+                            const step = target / 50;
+                            
+                            if (current < target) {
+                                stat.textContent = Math.ceil(current + step);
+                                setTimeout(increment, 30);
+                            } else {
+                                stat.textContent = finalValue;
+                            }
+                        };
+                        
+                        increment();
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+    </script>
+</body>
+</html>
+```

@@ -1,0 +1,4503 @@
+{
+  "runId": "run-batch-1778496412535-84ab01b6",
+  "channelId": "cloud-demo-newharness-0504",
+  "actorId": "channel-cloud-demo-newharness-0504",
+  "sessionId": "user2-0713d62b0c7949f58ee30e3554e5a34e",
+  "userId": "user2",
+  "attempt": 1,
+  "expectedFormat": "markdown",
+  "prompt": "Create a markdown slide deck about Autonomous AI Governance. Output only markdown.",
+  "toolCalls": [],
+  "trace": [
+    {
+      "eventIdx": 1,
+      "type": "messageStart",
+      "messageIndex": 1,
+      "role": "assistant"
+    },
+    {
+      "eventIdx": 2,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "#"
+    },
+    {
+      "eventIdx": 3,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Autonomous AI Governance"
+    },
+    {
+      "eventIdx": 4,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n## Frameworks, Challenges, an"
+    },
+    {
+      "eventIdx": 5,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Future Directions\n\n---\n\n##"
+    },
+    {
+      "eventIdx": 6,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Slide 1: Introduction"
+    },
+    {
+      "eventIdx": 7,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### What"
+    },
+    {
+      "eventIdx": 8,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " is Autonomous AI Governance?"
+    },
+    {
+      "eventIdx": 9,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n-"
+    },
+    {
+      "eventIdx": 10,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Definition**: The systematic approach"
+    },
+    {
+      "eventIdx": 11,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to managing,"
+    },
+    {
+      "eventIdx": 12,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " over"
+    },
+    {
+      "eventIdx": 13,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "seeing, and controlling AI systems that"
+    },
+    {
+      "eventIdx": 14,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " operate with"
+    },
+    {
+      "eventIdx": 15,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " minimal human intervention\n- **"
+    },
+    {
+      "eventIdx": 16,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Scope**: Encompasses technical"
+    },
+    {
+      "eventIdx": 17,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", ethical"
+    },
+    {
+      "eventIdx": 18,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", legal"
+    },
+    {
+      "eventIdx": 19,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", and operational"
+    },
+    {
+      "eventIdx": 20,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " dimensions"
+    },
+    {
+      "eventIdx": 21,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Goal"
+    },
+    {
+      "eventIdx": 22,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Ensure AI systems remain aligne"
+    },
+    {
+      "eventIdx": 23,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d with human values and organizational"
+    },
+    {
+      "eventIdx": 24,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " objectives while"
+    },
+    {
+      "eventIdx": 25,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " operating"
+    },
+    {
+      "eventIdx": 26,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " autonom"
+    },
+    {
+      "eventIdx": 27,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ously\n\n### Why It"
+    },
+    {
+      "eventIdx": 28,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Matters\n\n- AI"
+    },
+    {
+      "eventIdx": 29,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " systems increasingly"
+    },
+    {
+      "eventIdx": 30,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " make"
+    },
+    {
+      "eventIdx": 31,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " decisions without"
+    },
+    {
+      "eventIdx": 32,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " human oversight\n- Growing"
+    },
+    {
+      "eventIdx": 33,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " complexity an"
+    },
+    {
+      "eventIdx": 34,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d capability"
+    },
+    {
+      "eventIdx": 35,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of autonomous"
+    },
+    {
+      "eventIdx": 36,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " systems\n- Nee"
+    },
+    {
+      "eventIdx": 37,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d for accountability"
+    },
+    {
+      "eventIdx": 38,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and transparency in AI decision-making"
+    },
+    {
+      "eventIdx": 39,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Regulatory"
+    },
+    {
+      "eventIdx": 40,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " compliance"
+    },
+    {
+      "eventIdx": 41,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 42,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d risk management requirements"
+    },
+    {
+      "eventIdx": 43,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n---\n\n## Slide 2:"
+    },
+    {
+      "eventIdx": 44,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Current Governance Landscape\n\n###"
+    },
+    {
+      "eventIdx": 45,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Regulatory Environment"
+    },
+    {
+      "eventIdx": 46,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n-"
+    },
+    {
+      "eventIdx": 47,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **EU"
+    },
+    {
+      "eventIdx": 48,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI Act**:"
+    },
+    {
+      "eventIdx": 49,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Comprehensive framework for AI regulation"
+    },
+    {
+      "eventIdx": 50,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **"
+    },
+    {
+      "eventIdx": 51,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "N"
+    },
+    {
+      "eventIdx": 52,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "IST AI Risk Management Framework**: US"
+    },
+    {
+      "eventIdx": 53,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-"
+    },
+    {
+      "eventIdx": 54,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "based risk"
+    },
+    {
+      "eventIdx": 55,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " assessment"
+    },
+    {
+      "eventIdx": 56,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " approach"
+    },
+    {
+      "eventIdx": 57,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **ISO/"
+    },
+    {
+      "eventIdx": 58,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "IEC 23"
+    },
+    {
+      "eventIdx": 59,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "053"
+    },
+    {
+      "eventIdx": 60,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Framework"
+    },
+    {
+      "eventIdx": 61,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for AI risk"
+    },
+    {
+      "eventIdx": 62,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " management\n- **"
+    },
+    {
+      "eventIdx": 63,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Sector"
+    },
+    {
+      "eventIdx": 64,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-specific regulations**: Healthcare, finance,"
+    },
+    {
+      "eventIdx": 65,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " transportation"
+    },
+    {
+      "eventIdx": 66,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Industry"
+    },
+    {
+      "eventIdx": 67,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standards"
+    },
+    {
+      "eventIdx": 68,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n- **IEEE"
+    },
+    {
+      "eventIdx": 69,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standards"
+    },
+    {
+      "eventIdx": 70,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Ethical"
+    },
+    {
+      "eventIdx": 71,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " design"
+    },
+    {
+      "eventIdx": 72,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 73,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d algorith"
+    },
+    {
+      "eventIdx": 74,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "mic accountability"
+    },
+    {
+      "eventIdx": 75,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Partnership"
+    },
+    {
+      "eventIdx": 76,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " on"
+    },
+    {
+      "eventIdx": 77,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI**: Industry"
+    },
+    {
+      "eventIdx": 78,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " collaboration"
+    },
+    {
+      "eventIdx": 79,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " on best"
+    },
+    {
+      "eventIdx": 80,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " practices\n- **AI"
+    },
+    {
+      "eventIdx": 81,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Ethics Guidelines"
+    },
+    {
+      "eventIdx": 82,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Company"
+    },
+    {
+      "eventIdx": 83,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-specific governance"
+    },
+    {
+      "eventIdx": 84,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " frameworks\n- **Open"
+    },
+    {
+      "eventIdx": 85,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Source"
+    },
+    {
+      "eventIdx": 86,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Initiatives"
+    },
+    {
+      "eventIdx": 87,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Community"
+    },
+    {
+      "eventIdx": 88,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-driven governance"
+    },
+    {
+      "eventIdx": 89,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " models\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 90,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "3: Key Governance Frameworks"
+    },
+    {
+      "eventIdx": 91,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Multi"
+    },
+    {
+      "eventIdx": 92,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-Lay"
+    },
+    {
+      "eventIdx": 93,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ered Approach"
+    },
+    {
+      "eventIdx": 94,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n####"
+    },
+    {
+      "eventIdx": 95,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " 1. Strategic"
+    },
+    {
+      "eventIdx": 96,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Layer"
+    },
+    {
+      "eventIdx": 97,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Boar"
+    },
+    {
+      "eventIdx": 98,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Oversight**: Executive"
+    },
+    {
+      "eventIdx": 99,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " accountability"
+    },
+    {
+      "eventIdx": 100,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for"
+    },
+    {
+      "eventIdx": 101,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI governance"
+    },
+    {
+      "eventIdx": 102,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Risk"
+    },
+    {
+      "eventIdx": 103,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Appetite"
+    },
+    {
+      "eventIdx": 104,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Defining"
+    },
+    {
+      "eventIdx": 105,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " acceptable levels"
+    },
+    {
+      "eventIdx": 106,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of AI"
+    },
+    {
+      "eventIdx": 107,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-"
+    },
+    {
+      "eventIdx": 108,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "related risk"
+    },
+    {
+      "eventIdx": 109,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Policy"
+    },
+    {
+      "eventIdx": 110,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Framework**: High"
+    },
+    {
+      "eventIdx": 111,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-level principles"
+    },
+    {
+      "eventIdx": 112,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and guidelines"
+    },
+    {
+      "eventIdx": 113,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n#### 2."
+    },
+    {
+      "eventIdx": 114,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Operational Layer\n- **AI"
+    },
+    {
+      "eventIdx": 115,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Ethics"
+    },
+    {
+      "eventIdx": 116,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Committees**: Cross"
+    },
+    {
+      "eventIdx": 117,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-functional governance bodies\n- **Risk"
+    },
+    {
+      "eventIdx": 118,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Assessment"
+    },
+    {
+      "eventIdx": 119,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Processes"
+    },
+    {
+      "eventIdx": 120,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Systematic"
+    },
+    {
+      "eventIdx": 121,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " evaluation of AI systems"
+    },
+    {
+      "eventIdx": 122,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Compliance"
+    },
+    {
+      "eventIdx": 123,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Monitoring**:"
+    },
+    {
+      "eventIdx": 124,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Ongoing oversight"
+    },
+    {
+      "eventIdx": 125,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 126,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d au"
+    },
+    {
+      "eventIdx": 127,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "diting\n\n#### 3. Technical Layer"
+    },
+    {
+      "eventIdx": 128,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Model"
+    },
+    {
+      "eventIdx": 129,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance**: Version"
+    },
+    {
+      "eventIdx": 130,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " control,"
+    },
+    {
+      "eventIdx": 131,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " testing, validation"
+    },
+    {
+      "eventIdx": 132,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Data"
+    },
+    {
+      "eventIdx": 133,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance**: Quality"
+    },
+    {
+      "eventIdx": 134,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ","
+    },
+    {
+      "eventIdx": 135,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " privacy"
+    },
+    {
+      "eventIdx": 136,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", bias"
+    },
+    {
+      "eventIdx": 137,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " management\n- **Infrastructure"
+    },
+    {
+      "eventIdx": 138,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Controls"
+    },
+    {
+      "eventIdx": 139,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Security"
+    },
+    {
+      "eventIdx": 140,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", monitoring"
+    },
+    {
+      "eventIdx": 141,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", logging"
+    },
+    {
+      "eventIdx": 142,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n---\n\n## Slide 4"
+    },
+    {
+      "eventIdx": 143,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ": Risk Assessment Framework"
+    },
+    {
+      "eventIdx": 144,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Risk Categories\n\n#### Technical"
+    },
+    {
+      "eventIdx": 145,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Risks\n- **Model"
+    },
+    {
+      "eventIdx": 146,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Drift"
+    },
+    {
+      "eventIdx": 147,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Performance"
+    },
+    {
+      "eventIdx": 148,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " degradation over time\n- **"
+    },
+    {
+      "eventIdx": 149,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Adversarial Attacks**: Mal"
+    },
+    {
+      "eventIdx": 150,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "icious manipulation"
+    },
+    {
+      "eventIdx": 151,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of AI systems\n- **System"
+    },
+    {
+      "eventIdx": 152,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Failures**: Unexpecte"
+    },
+    {
+      "eventIdx": 153,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d behaviors"
+    },
+    {
+      "eventIdx": 154,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " or crashes"
+    },
+    {
+      "eventIdx": 155,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Data Quality"
+    },
+    {
+      "eventIdx": 156,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Issues**: Bi"
+    },
+    {
+      "eventIdx": 157,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ased or corrupted training data\n\n####"
+    },
+    {
+      "eventIdx": 158,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Operational"
+    },
+    {
+      "eventIdx": 159,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Risks\n- **Decision"
+    },
+    {
+      "eventIdx": 160,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Transparency"
+    },
+    {
+      "eventIdx": 161,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Explain"
+    },
+    {
+      "eventIdx": 162,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ability of AI decisions\n- **Human"
+    },
+    {
+      "eventIdx": 163,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-AI Interaction"
+    },
+    {
+      "eventIdx": 164,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Appropriate"
+    },
+    {
+      "eventIdx": 165,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " levels"
+    },
+    {
+      "eventIdx": 166,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of human oversight\n- **Scal"
+    },
+    {
+      "eventIdx": 167,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ability Challenges**: Managing"
+    },
+    {
+      "eventIdx": 168,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 169,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " systems"
+    },
+    {
+      "eventIdx": 170,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " at scale\n- **Integration"
+    },
+    {
+      "eventIdx": 171,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Complexity"
+    },
+    {
+      "eventIdx": 172,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Compatibility"
+    },
+    {
+      "eventIdx": 173,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " with existing systems\n\n####"
+    },
+    {
+      "eventIdx": 174,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Regulatory"
+    },
+    {
+      "eventIdx": 175,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Risks\n- **Compliance"
+    },
+    {
+      "eventIdx": 176,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Violations"
+    },
+    {
+      "eventIdx": 177,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Failure to meet regulatory requirements"
+    },
+    {
+      "eventIdx": 178,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Legal"
+    },
+    {
+      "eventIdx": 179,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Liability**: Accountability"
+    },
+    {
+      "eventIdx": 180,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for AI-driven"
+    },
+    {
+      "eventIdx": 181,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " decisions\n- **Privacy"
+    },
+    {
+      "eventIdx": 182,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Bre"
+    },
+    {
+      "eventIdx": 183,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "aches**:"
+    },
+    {
+      "eventIdx": 184,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Unauthorized use"
+    },
+    {
+      "eventIdx": 185,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of personal data\n- **Discrimination"
+    },
+    {
+      "eventIdx": 186,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Bi"
+    },
+    {
+      "eventIdx": 187,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ased outcomes"
+    },
+    {
+      "eventIdx": 188,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " affecting"
+    },
+    {
+      "eventIdx": 189,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " protecte"
+    },
+    {
+      "eventIdx": 190,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d groups\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 191,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "5: Accountability"
+    },
+    {
+      "eventIdx": 192,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Mechanisms\n\n### Human"
+    },
+    {
+      "eventIdx": 193,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-"
+    },
+    {
+      "eventIdx": 194,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "in-the-Loop ("
+    },
+    {
+      "eventIdx": 195,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "HITL)"
+    },
+    {
+      "eventIdx": 196,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n-"
+    },
+    {
+      "eventIdx": 197,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Meaningful"
+    },
+    {
+      "eventIdx": 198,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Human"
+    },
+    {
+      "eventIdx": 199,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Control**: Ensuring humans"
+    },
+    {
+      "eventIdx": 200,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " retain"
+    },
+    {
+      "eventIdx": 201,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " decision authority"
+    },
+    {
+      "eventIdx": 202,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Override"
+    },
+    {
+      "eventIdx": 203,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Capabilities**: Ability"
+    },
+    {
+      "eventIdx": 204,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to intervene in"
+    },
+    {
+      "eventIdx": 205,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 206,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " processes"
+    },
+    {
+      "eventIdx": 207,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Escal"
+    },
+    {
+      "eventIdx": 208,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ation Procedures**: Clear path"
+    },
+    {
+      "eventIdx": 209,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ways for human intervention\n- **"
+    },
+    {
+      "eventIdx": 210,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Compet"
+    },
+    {
+      "eventIdx": 211,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ency"
+    },
+    {
+      "eventIdx": 212,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Requirements"
+    },
+    {
+      "eventIdx": 213,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Training"
+    },
+    {
+      "eventIdx": 214,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for"
+    },
+    {
+      "eventIdx": 215,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " human"
+    },
+    {
+      "eventIdx": 216,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " operators"
+    },
+    {
+      "eventIdx": 217,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n###"
+    },
+    {
+      "eventIdx": 218,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Algorith"
+    },
+    {
+      "eventIdx": 219,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "mic Au"
+    },
+    {
+      "eventIdx": 220,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "diting\n\n- **Regular"
+    },
+    {
+      "eventIdx": 221,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Assess"
+    },
+    {
+      "eventIdx": 222,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ments**: Periodic evaluation of AI system"
+    },
+    {
+      "eventIdx": 223,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " performance\n- **Bias Testing"
+    },
+    {
+      "eventIdx": 224,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Systematic detection"
+    },
+    {
+      "eventIdx": 225,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of discriminatory outcomes\n- **Performance"
+    },
+    {
+      "eventIdx": 226,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Monitoring**: Continuous tracking of key"
+    },
+    {
+      "eventIdx": 227,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " metrics\n- **Thir"
+    },
+    {
+      "eventIdx": 228,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d-Party Validation"
+    },
+    {
+      "eventIdx": 229,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Independent verification of AI systems"
+    },
+    {
+      "eventIdx": 230,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Documentation"
+    },
+    {
+      "eventIdx": 231,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and Tr"
+    },
+    {
+      "eventIdx": 232,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "aceability\n\n- **Model"
+    },
+    {
+      "eventIdx": 233,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Cards"
+    },
+    {
+      "eventIdx": 234,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Standar"
+    },
+    {
+      "eventIdx": 235,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dized documentation of"
+    },
+    {
+      "eventIdx": 236,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI models"
+    },
+    {
+      "eventIdx": 237,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Decision"
+    },
+    {
+      "eventIdx": 238,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Logs**: Audit trails of"
+    },
+    {
+      "eventIdx": 239,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI-"
+    },
+    {
+      "eventIdx": 240,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "driven decisions\n- **Data"
+    },
+    {
+      "eventIdx": 241,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Lineage**: Tracking data"
+    },
+    {
+      "eventIdx": 242,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " sources"
+    },
+    {
+      "eventIdx": 243,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and transformations\n- **Version"
+    },
+    {
+      "eventIdx": 244,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Control**: Managing"
+    },
+    {
+      "eventIdx": 245,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " changes"
+    },
+    {
+      "eventIdx": 246,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to AI systems over"
+    },
+    {
+      "eventIdx": 247,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " time\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 248,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "6: Technical Controls"
+    },
+    {
+      "eventIdx": 249,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Model Governance\n\n#### Development"
+    },
+    {
+      "eventIdx": 250,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Phase"
+    },
+    {
+      "eventIdx": 251,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Ethical"
+    },
+    {
+      "eventIdx": 252,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Review"
+    },
+    {
+      "eventIdx": 253,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Assessment"
+    },
+    {
+      "eventIdx": 254,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of potential"
+    },
+    {
+      "eventIdx": 255,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " soci"
+    },
+    {
+      "eventIdx": 256,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "etal impacts\n- **Bias Testing"
+    },
+    {
+      "eventIdx": 257,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Evaluation"
+    },
+    {
+      "eventIdx": 258,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for"
+    },
+    {
+      "eventIdx": 259,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " discriminatory outcomes\n- **Rob"
+    },
+    {
+      "eventIdx": 260,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ustness Testing**: Stress"
+    },
+    {
+      "eventIdx": 261,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " testing under"
+    },
+    {
+      "eventIdx": 262,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " various conditions\n- **Security"
+    },
+    {
+      "eventIdx": 263,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Assessment"
+    },
+    {
+      "eventIdx": 264,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Vulnerability analysis and mit"
+    },
+    {
+      "eventIdx": 265,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "igation\n\n#### Deployment Phase\n-"
+    },
+    {
+      "eventIdx": 266,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Stage"
+    },
+    {
+      "eventIdx": 267,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Rollout**: Gradual deployment"
+    },
+    {
+      "eventIdx": 268,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " with monitoring\n- **A"
+    },
+    {
+      "eventIdx": 269,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "/B Testing**: Comparative"
+    },
+    {
+      "eventIdx": 270,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " evaluation of model"
+    },
+    {
+      "eventIdx": 271,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " versions"
+    },
+    {
+      "eventIdx": 272,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Performance"
+    },
+    {
+      "eventIdx": 273,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Bas"
+    },
+    {
+      "eventIdx": 274,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "elines**: Establishing expecte"
+    },
+    {
+      "eventIdx": 275,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d behavior"
+    },
+    {
+      "eventIdx": 276,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " patterns"
+    },
+    {
+      "eventIdx": 277,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Roll"
+    },
+    {
+      "eventIdx": 278,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "back Procedures**: Ability"
+    },
+    {
+      "eventIdx": 279,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to revert to previous versions\n\n####"
+    },
+    {
+      "eventIdx": 280,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Operations"
+    },
+    {
+      "eventIdx": 281,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Phase\n- **Continuous"
+    },
+    {
+      "eventIdx": 282,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Monitoring**: Real-time performance tracking"
+    },
+    {
+      "eventIdx": 283,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Drift"
+    },
+    {
+      "eventIdx": 284,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Detection**: Identification"
+    },
+    {
+      "eventIdx": 285,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of model degradation\n- **"
+    },
+    {
+      "eventIdx": 286,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Feedback"
+    },
+    {
+      "eventIdx": 287,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Loops**: Incorporation"
+    },
+    {
+      "eventIdx": 288,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of operational"
+    },
+    {
+      "eventIdx": 289,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " lear"
+    },
+    {
+      "eventIdx": 290,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "nings\n- **Regular"
+    },
+    {
+      "eventIdx": 291,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Re"
+    },
+    {
+      "eventIdx": 292,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "training**: Updating models"
+    },
+    {
+      "eventIdx": 293,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " with"
+    },
+    {
+      "eventIdx": 294,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " new data\n\n---\n\n## Slide"
+    },
+    {
+      "eventIdx": 295,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " 7: Data"
+    },
+    {
+      "eventIdx": 296,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance\n\n### Data Quality Management"
+    },
+    {
+      "eventIdx": 297,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n-"
+    },
+    {
+      "eventIdx": 298,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Data Validation**: Ensuring accuracy"
+    },
+    {
+      "eventIdx": 299,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and completeness\n- **Bias"
+    },
+    {
+      "eventIdx": 300,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Detection"
+    },
+    {
+      "eventIdx": 301,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Identifying and mitigating data"
+    },
+    {
+      "eventIdx": 302,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " biases\n- **Privacy"
+    },
+    {
+      "eventIdx": 303,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Protection**: Implementing"
+    },
+    {
+      "eventIdx": 304,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " data"
+    },
+    {
+      "eventIdx": 305,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " anonym"
+    },
+    {
+      "eventIdx": 306,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ization techniques"
+    },
+    {
+      "eventIdx": 307,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Consent Management**:"
+    },
+    {
+      "eventIdx": 308,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Tracking"
+    },
+    {
+      "eventIdx": 309,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and hon"
+    },
+    {
+      "eventIdx": 310,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "oring data"
+    },
+    {
+      "eventIdx": 311,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " usage"
+    },
+    {
+      "eventIdx": 312,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " permissions"
+    },
+    {
+      "eventIdx": 313,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Data Lifecycle Management\n\n-"
+    },
+    {
+      "eventIdx": 314,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Collection"
+    },
+    {
+      "eventIdx": 315,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standards"
+    },
+    {
+      "eventIdx": 316,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Ethical"
+    },
+    {
+      "eventIdx": 317,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 318,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d legal data"
+    },
+    {
+      "eventIdx": 319,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " acquisition"
+    },
+    {
+      "eventIdx": 320,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Storage Security"
+    },
+    {
+      "eventIdx": 321,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Protecting data at"
+    },
+    {
+      "eventIdx": 322,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " rest and in transit\n- **Access"
+    },
+    {
+      "eventIdx": 323,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Controls**: Role"
+    },
+    {
+      "eventIdx": 324,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-based permissions for"
+    },
+    {
+      "eventIdx": 325,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " data access\n- **Retention"
+    },
+    {
+      "eventIdx": 326,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Policies**: Appropriate"
+    },
+    {
+      "eventIdx": 327,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " data"
+    },
+    {
+      "eventIdx": 328,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " lifecycle"
+    },
+    {
+      "eventIdx": 329,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " management"
+    },
+    {
+      "eventIdx": 330,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Deletion Procedures**:"
+    },
+    {
+      "eventIdx": 331,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Secure"
+    },
+    {
+      "eventIdx": 332,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " data"
+    },
+    {
+      "eventIdx": 333,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " disposal"
+    },
+    {
+      "eventIdx": 334,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " when"
+    },
+    {
+      "eventIdx": 335,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " require"
+    },
+    {
+      "eventIdx": 336,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d\n\n---\n\n## Slide 8"
+    },
+    {
+      "eventIdx": 337,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ": Organizational"
+    },
+    {
+      "eventIdx": 338,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Structure"
+    },
+    {
+      "eventIdx": 339,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Governance Bodies"
+    },
+    {
+      "eventIdx": 340,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n#### AI"
+    },
+    {
+      "eventIdx": 341,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance Committee\n- **Composition**:"
+    },
+    {
+      "eventIdx": 342,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Cross"
+    },
+    {
+      "eventIdx": 343,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-functional leadership"
+    },
+    {
+      "eventIdx": 344,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " team\n- **Responsibilities**: Strategic"
+    },
+    {
+      "eventIdx": 345,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " oversight an"
+    },
+    {
+      "eventIdx": 346,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d policy development\n- **Decision"
+    },
+    {
+      "eventIdx": 347,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Authority"
+    },
+    {
+      "eventIdx": 348,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Approval of high"
+    },
+    {
+      "eventIdx": 349,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-risk"
+    },
+    {
+      "eventIdx": 350,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI initiatives\n- **Reporting**:"
+    },
+    {
+      "eventIdx": 351,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Regular updates to board and executives"
+    },
+    {
+      "eventIdx": 352,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n#### AI"
+    },
+    {
+      "eventIdx": 353,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Ethics Board\n- **Composition**:"
+    },
+    {
+      "eventIdx": 354,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Internal"
+    },
+    {
+      "eventIdx": 355,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and external ethics"
+    },
+    {
+      "eventIdx": 356,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " experts\n- **Responsibilities**:"
+    },
+    {
+      "eventIdx": 357,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Ethical review of AI applications"
+    },
+    {
+      "eventIdx": 358,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Advisory"
+    },
+    {
+      "eventIdx": 359,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Role**: Guidance on ethical considerations"
+    },
+    {
+      "eventIdx": 360,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Independence"
+    },
+    {
+      "eventIdx": 361,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Autonomous"
+    },
+    {
+      "eventIdx": 362,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " decision-making authority\n\n#### Technical"
+    },
+    {
+      "eventIdx": 363,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Review"
+    },
+    {
+      "eventIdx": 364,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Panels"
+    },
+    {
+      "eventIdx": 365,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Composition**: Technical"
+    },
+    {
+      "eventIdx": 366,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " experts an"
+    },
+    {
+      "eventIdx": 367,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d domain specialists\n- **Responsibilities**:"
+    },
+    {
+      "eventIdx": 368,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Technical"
+    },
+    {
+      "eventIdx": 369,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " validation"
+    },
+    {
+      "eventIdx": 370,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and risk assessment\n- **Scope"
+    },
+    {
+      "eventIdx": 371,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Model"
+    },
+    {
+      "eventIdx": 372,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " architecture"
+    },
+    {
+      "eventIdx": 373,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ","
+    },
+    {
+      "eventIdx": 374,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " data quality, security"
+    },
+    {
+      "eventIdx": 375,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Frequency"
+    },
+    {
+      "eventIdx": 376,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Regular"
+    },
+    {
+      "eventIdx": 377,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " reviews throughout"
+    },
+    {
+      "eventIdx": 378,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 379,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " lifecycle\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 380,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "9: Implementation"
+    },
+    {
+      "eventIdx": 381,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Challenges"
+    },
+    {
+      "eventIdx": 382,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Technical"
+    },
+    {
+      "eventIdx": 383,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Challenges\n\n-"
+    },
+    {
+      "eventIdx": 384,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Complexity"
+    },
+    {
+      "eventIdx": 385,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Managing sophisticate"
+    },
+    {
+      "eventIdx": 386,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d AI systems at"
+    },
+    {
+      "eventIdx": 387,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " scale\n- **Interpret"
+    },
+    {
+      "eventIdx": 388,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ability**: Understanding"
+    },
+    {
+      "eventIdx": 389,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI decision-making processes\n- **"
+    },
+    {
+      "eventIdx": 390,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Integration"
+    },
+    {
+      "eventIdx": 391,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Incorporating"
+    },
+    {
+      "eventIdx": 392,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 393,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " into existing workflows"
+    },
+    {
+      "eventIdx": 394,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Standar"
+    },
+    {
+      "eventIdx": 395,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dization**: Lack"
+    },
+    {
+      "eventIdx": 396,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of universal"
+    },
+    {
+      "eventIdx": 397,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 398,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " standards"
+    },
+    {
+      "eventIdx": 399,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Organizational"
+    },
+    {
+      "eventIdx": 400,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Challenges\n\n- **Cultural Change"
+    },
+    {
+      "eventIdx": 401,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Shifting min"
+    },
+    {
+      "eventIdx": 402,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dsets"
+    },
+    {
+      "eventIdx": 403,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " towar"
+    },
+    {
+      "eventIdx": 404,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d responsible"
+    },
+    {
+      "eventIdx": 405,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI\n- **Resource Allocation**:"
+    },
+    {
+      "eventIdx": 406,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Investing"
+    },
+    {
+      "eventIdx": 407,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " in governance capabilities"
+    },
+    {
+      "eventIdx": 408,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Skill"
+    },
+    {
+      "eventIdx": 409,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Gaps**: Building"
+    },
+    {
+      "eventIdx": 410,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 411,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance expertise\n- **Change"
+    },
+    {
+      "eventIdx": 412,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Management**: Adap"
+    },
+    {
+      "eventIdx": 413,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ting processes"
+    },
+    {
+      "eventIdx": 414,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 415,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d procedures\n\n###"
+    },
+    {
+      "eventIdx": 416,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Regulatory"
+    },
+    {
+      "eventIdx": 417,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Challenges\n\n- **Evol"
+    },
+    {
+      "eventIdx": 418,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ving Landscape"
+    },
+    {
+      "eventIdx": 419,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Keeping pace with changing"
+    },
+    {
+      "eventIdx": 420,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " regulations\n- **Juris"
+    },
+    {
+      "eventIdx": 421,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dictional Differences"
+    },
+    {
+      "eventIdx": 422,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Managing"
+    },
+    {
+      "eventIdx": 423,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " global"
+    },
+    {
+      "eventIdx": 424,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " compliance"
+    },
+    {
+      "eventIdx": 425,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " requirements"
+    },
+    {
+      "eventIdx": 426,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Interpretation"
+    },
+    {
+      "eventIdx": 427,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Understanding"
+    },
+    {
+      "eventIdx": 428,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " regulatory"
+    },
+    {
+      "eventIdx": 429,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " intent"
+    },
+    {
+      "eventIdx": 430,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and application"
+    },
+    {
+      "eventIdx": 431,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Enforcement**: Preparing"
+    },
+    {
+      "eventIdx": 432,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for regulatory scrut"
+    },
+    {
+      "eventIdx": 433,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "iny an"
+    },
+    {
+      "eventIdx": 434,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d au"
+    },
+    {
+      "eventIdx": 435,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dits\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 436,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "10: Best"
+    },
+    {
+      "eventIdx": 437,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Practices\n\n### Governance Design"
+    },
+    {
+      "eventIdx": 438,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Principles\n\n####"
+    },
+    {
+      "eventIdx": 439,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " "
+    },
+    {
+      "eventIdx": 440,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "1. Risk"
+    },
+    {
+      "eventIdx": 441,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-Base"
+    },
+    {
+      "eventIdx": 442,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Approach\n-"
+    },
+    {
+      "eventIdx": 443,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Priorit"
+    },
+    {
+      "eventIdx": 444,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ize governance"
+    },
+    {
+      "eventIdx": 445,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " efforts"
+    },
+    {
+      "eventIdx": 446,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " based on risk"
+    },
+    {
+      "eventIdx": 447,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " assessment"
+    },
+    {
+      "eventIdx": 448,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Implement"
+    },
+    {
+      "eventIdx": 449,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " controls"
+    },
+    {
+      "eventIdx": 450,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " proport"
+    },
+    {
+      "eventIdx": 451,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ionate"
+    },
+    {
+      "eventIdx": 452,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to potential"
+    },
+    {
+      "eventIdx": 453,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " impact\n- Focus"
+    },
+    {
+      "eventIdx": 454,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " resources"
+    },
+    {
+      "eventIdx": 455,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " on highest"
+    },
+    {
+      "eventIdx": 456,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-risk AI"
+    },
+    {
+      "eventIdx": 457,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " applications"
+    },
+    {
+      "eventIdx": 458,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n#### 2. Transparency"
+    },
+    {
+      "eventIdx": 459,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and Explainability\n-"
+    },
+    {
+      "eventIdx": 460,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Maintain"
+    },
+    {
+      "eventIdx": 461,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " clear documentation of AI systems"
+    },
+    {
+      "eventIdx": 462,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Provide explan"
+    },
+    {
+      "eventIdx": 463,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ations for AI-driven decisions\n-"
+    },
+    {
+      "eventIdx": 464,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Enable"
+    },
+    {
+      "eventIdx": 465,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " stakeholder understanding of AI processes"
+    },
+    {
+      "eventIdx": 466,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n#### 3. Continuous"
+    },
+    {
+      "eventIdx": 467,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Improvement"
+    },
+    {
+      "eventIdx": 468,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n-"
+    },
+    {
+      "eventIdx": 469,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Regularly review and update governance frameworks\n-"
+    },
+    {
+      "eventIdx": 470,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Incorporate"
+    },
+    {
+      "eventIdx": 471,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " lessons learned from AI deployments\n-"
+    },
+    {
+      "eventIdx": 472,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Adapt to changing technology"
+    },
+    {
+      "eventIdx": 473,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and regulatory landscape"
+    },
+    {
+      "eventIdx": 474,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n####"
+    },
+    {
+      "eventIdx": 475,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " 4. Stakeholder Engagement"
+    },
+    {
+      "eventIdx": 476,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Involve diverse perspectives"
+    },
+    {
+      "eventIdx": 477,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " in governance decisions\n- Engage"
+    },
+    {
+      "eventIdx": 478,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " with regul"
+    },
+    {
+      "eventIdx": 479,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ators,"
+    },
+    {
+      "eventIdx": 480,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " customers"
+    },
+    {
+      "eventIdx": 481,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ", and civil"
+    },
+    {
+      "eventIdx": 482,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " society\n- Buil"
+    },
+    {
+      "eventIdx": 483,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d trust through transparent"
+    },
+    {
+      "eventIdx": 484,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " communication\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 485,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "11:"
+    },
+    {
+      "eventIdx": 486,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Emerging"
+    },
+    {
+      "eventIdx": 487,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Trends\n\n### Technology"
+    },
+    {
+      "eventIdx": 488,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Trends\n\n-"
+    },
+    {
+      "eventIdx": 489,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **"
+    },
+    {
+      "eventIdx": 490,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Federated Learning**: Distribute"
+    },
+    {
+      "eventIdx": 491,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d AI training approaches"
+    },
+    {
+      "eventIdx": 492,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Expl"
+    },
+    {
+      "eventIdx": 493,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ainable AI**: Improve"
+    },
+    {
+      "eventIdx": 494,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d interpret"
+    },
+    {
+      "eventIdx": 495,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ability techniques"
+    },
+    {
+      "eventIdx": 496,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **AI"
+    },
+    {
+      "eventIdx": 497,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Safety"
+    },
+    {
+      "eventIdx": 498,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Research"
+    },
+    {
+      "eventIdx": 499,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Advance"
+    },
+    {
+      "eventIdx": 500,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d safety"
+    },
+    {
+      "eventIdx": 501,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 502,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d alignment"
+    },
+    {
+      "eventIdx": 503,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " methods\n- **Automate"
+    },
+    {
+      "eventIdx": 504,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Governance**: AI"
+    },
+    {
+      "eventIdx": 505,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-powere"
+    },
+    {
+      "eventIdx": 506,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d governance tools"
+    },
+    {
+      "eventIdx": 507,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Regulatory Trends\n\n-"
+    },
+    {
+      "eventIdx": 508,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Global"
+    },
+    {
+      "eventIdx": 509,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Harmonization**: Convergence of"
+    },
+    {
+      "eventIdx": 510,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " international"
+    },
+    {
+      "eventIdx": 511,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " standards\n- **Sector"
+    },
+    {
+      "eventIdx": 512,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-Specific Rules"
+    },
+    {
+      "eventIdx": 513,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Tailored regulations for different industries"
+    },
+    {
+      "eventIdx": 514,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Liability"
+    },
+    {
+      "eventIdx": 515,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Frameworks**: Clar"
+    },
+    {
+      "eventIdx": 516,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ification"
+    },
+    {
+      "eventIdx": 517,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of legal"
+    },
+    {
+      "eventIdx": 518,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " responsibility"
+    },
+    {
+      "eventIdx": 519,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Certification"
+    },
+    {
+      "eventIdx": 520,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Programs**: Standardized AI"
+    },
+    {
+      "eventIdx": 521,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " system"
+    },
+    {
+      "eventIdx": 522,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " validation\n\n### Industry"
+    },
+    {
+      "eventIdx": 523,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Trends"
+    },
+    {
+      "eventIdx": 524,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n- **AI"
+    },
+    {
+      "eventIdx": 525,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance"
+    },
+    {
+      "eventIdx": 526,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Platforms"
+    },
+    {
+      "eventIdx": 527,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Integrate"
+    },
+    {
+      "eventIdx": 528,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d governance solutions\n- **Thir"
+    },
+    {
+      "eventIdx": 529,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d-Party Au"
+    },
+    {
+      "eventIdx": 530,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "diting**: Independent"
+    },
+    {
+      "eventIdx": 531,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 532,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " assessment"
+    },
+    {
+      "eventIdx": 533,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " services"
+    },
+    {
+      "eventIdx": 534,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Insurance"
+    },
+    {
+      "eventIdx": 535,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Products"
+    },
+    {
+      "eventIdx": 536,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: AI"
+    },
+    {
+      "eventIdx": 537,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-specific"
+    },
+    {
+      "eventIdx": 538,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " risk coverage"
+    },
+    {
+      "eventIdx": 539,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Professional"
+    },
+    {
+      "eventIdx": 540,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standards"
+    },
+    {
+      "eventIdx": 541,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: AI"
+    },
+    {
+      "eventIdx": 542,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 543,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " cert"
+    },
+    {
+      "eventIdx": 544,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ifications\n\n---\n\n## Slide "
+    },
+    {
+      "eventIdx": 545,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "12: Future Directions\n\n### Short"
+    },
+    {
+      "eventIdx": 546,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-Term"
+    },
+    {
+      "eventIdx": 547,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " (1"
+    },
+    {
+      "eventIdx": 548,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-2 years)\n\n-"
+    },
+    {
+      "eventIdx": 549,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " **Regulatory"
+    },
+    {
+      "eventIdx": 550,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Compliance"
+    },
+    {
+      "eventIdx": 551,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Adap"
+    },
+    {
+      "eventIdx": 552,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ting to new AI"
+    },
+    {
+      "eventIdx": 553,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " regulations\n- **Tool"
+    },
+    {
+      "eventIdx": 554,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Development"
+    },
+    {
+      "eventIdx": 555,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Building"
+    },
+    {
+      "eventIdx": 556,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance infrastructure"
+    },
+    {
+      "eventIdx": 557,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Process"
+    },
+    {
+      "eventIdx": 558,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standar"
+    },
+    {
+      "eventIdx": 559,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dization**: Establishing consistent"
+    },
+    {
+      "eventIdx": 560,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " practices"
+    },
+    {
+      "eventIdx": 561,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Skill"
+    },
+    {
+      "eventIdx": 562,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Building"
+    },
+    {
+      "eventIdx": 563,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Training"
+    },
+    {
+      "eventIdx": 564,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 565,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " professionals"
+    },
+    {
+      "eventIdx": 566,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Medium-Term (3-"
+    },
+    {
+      "eventIdx": 567,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "5 years)\n\n- **"
+    },
+    {
+      "eventIdx": 568,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Automate"
+    },
+    {
+      "eventIdx": 569,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Governance**: AI"
+    },
+    {
+      "eventIdx": 570,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-powere"
+    },
+    {
+      "eventIdx": 571,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d governance tools"
+    },
+    {
+      "eventIdx": 572,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Industry"
+    },
+    {
+      "eventIdx": 573,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Standards"
+    },
+    {
+      "eventIdx": 574,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Mature"
+    },
+    {
+      "eventIdx": 575,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance frameworks\n- **Global"
+    },
+    {
+      "eventIdx": 576,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Coordination"
+    },
+    {
+      "eventIdx": 577,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: International"
+    },
+    {
+      "eventIdx": 578,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 579,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " alignment"
+    },
+    {
+      "eventIdx": 580,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Advance"
+    },
+    {
+      "eventIdx": 581,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d Au"
+    },
+    {
+      "eventIdx": 582,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "diting**: Sophisticated assessment"
+    },
+    {
+      "eventIdx": 583,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " techniques"
+    },
+    {
+      "eventIdx": 584,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Long-Term (5+"
+    },
+    {
+      "eventIdx": 585,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " years)\n\n- **Autonomous"
+    },
+    {
+      "eventIdx": 586,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance**: Self"
+    },
+    {
+      "eventIdx": 587,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-governing AI systems\n- **"
+    },
+    {
+      "eventIdx": 588,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Predict"
+    },
+    {
+      "eventIdx": 589,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "ive Risk"
+    },
+    {
+      "eventIdx": 590,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Management**: Pro"
+    },
+    {
+      "eventIdx": 591,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "active risk"
+    },
+    {
+      "eventIdx": 592,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " identification"
+    },
+    {
+      "eventIdx": 593,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Ecosystem"
+    },
+    {
+      "eventIdx": 594,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Integration"
+    },
+    {
+      "eventIdx": 595,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Seamless governance"
+    },
+    {
+      "eventIdx": 596,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " across AI"
+    },
+    {
+      "eventIdx": 597,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " lifecycle\n- **Soci"
+    },
+    {
+      "eventIdx": 598,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "etal Integration"
+    },
+    {
+      "eventIdx": 599,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: AI"
+    },
+    {
+      "eventIdx": 600,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance as social"
+    },
+    {
+      "eventIdx": 601,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " infrastructure"
+    },
+    {
+      "eventIdx": 602,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n---\n\n## Slide 13"
+    },
+    {
+      "eventIdx": 603,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ": Key"
+    },
+    {
+      "eventIdx": 604,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Takeaways\n\n### Critical"
+    },
+    {
+      "eventIdx": 605,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Success Factors\n\n1. **Leadership"
+    },
+    {
+      "eventIdx": 606,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Commitment**: Executive"
+    },
+    {
+      "eventIdx": 607,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " support"
+    },
+    {
+      "eventIdx": 608,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for governance"
+    },
+    {
+      "eventIdx": 609,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " initiatives"
+    },
+    {
+      "eventIdx": 610,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n2. **Cross"
+    },
+    {
+      "eventIdx": 611,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-Functional Collaboration**: Integration"
+    },
+    {
+      "eventIdx": 612,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " across"
+    },
+    {
+      "eventIdx": 613,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " organizational"
+    },
+    {
+      "eventIdx": 614,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " si"
+    },
+    {
+      "eventIdx": 615,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "los\n3. **Continuous Learning"
+    },
+    {
+      "eventIdx": 616,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**:"
+    },
+    {
+      "eventIdx": 617,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Adaptation"
+    },
+    {
+      "eventIdx": 618,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " to evolving AI"
+    },
+    {
+      "eventIdx": 619,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " landscape\n4. **Stakeholder"
+    },
+    {
+      "eventIdx": 620,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Engagement**: Building"
+    },
+    {
+      "eventIdx": 621,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " trust and transparency"
+    },
+    {
+      "eventIdx": 622,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n5. **Technical"
+    },
+    {
+      "eventIdx": 623,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Excellence"
+    },
+    {
+      "eventIdx": 624,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: Robust"
+    },
+    {
+      "eventIdx": 625,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " implementation"
+    },
+    {
+      "eventIdx": 626,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of governance controls"
+    },
+    {
+      "eventIdx": 627,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Action"
+    },
+    {
+      "eventIdx": 628,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Items\n\n-"
+    },
+    {
+      "eventIdx": 629,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Assess"
+    },
+    {
+      "eventIdx": 630,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " current"
+    },
+    {
+      "eventIdx": 631,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 632,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance maturity\n- Develop"
+    },
+    {
+      "eventIdx": 633,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " risk"
+    },
+    {
+      "eventIdx": 634,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "-"
+    },
+    {
+      "eventIdx": 635,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "based governance framework"
+    },
+    {
+      "eventIdx": 636,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Establish"
+    },
+    {
+      "eventIdx": 637,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 638,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " bodies"
+    },
+    {
+      "eventIdx": 639,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 640,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d processes"
+    },
+    {
+      "eventIdx": 641,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Implement technical controls and monitoring"
+    },
+    {
+      "eventIdx": 642,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Buil"
+    },
+    {
+      "eventIdx": 643,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d organizational capabilities"
+    },
+    {
+      "eventIdx": 644,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 645,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d culture"
+    },
+    {
+      "eventIdx": 646,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- Engage"
+    },
+    {
+      "eventIdx": 647,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " with"
+    },
+    {
+      "eventIdx": 648,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " regulatory"
+    },
+    {
+      "eventIdx": 649,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 650,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d industry developments"
+    },
+    {
+      "eventIdx": 651,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n---\n\n## Slide 14"
+    },
+    {
+      "eventIdx": 652,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ": Questions"
+    },
+    {
+      "eventIdx": 653,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for Discussion"
+    },
+    {
+      "eventIdx": 654,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n###"
+    },
+    {
+      "eventIdx": 655,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Strategic"
+    },
+    {
+      "eventIdx": 656,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Questions\n\n-"
+    },
+    {
+      "eventIdx": 657,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " How does"
+    },
+    {
+      "eventIdx": 658,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 659,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance align with organizational strategy?\n-"
+    },
+    {
+      "eventIdx": 660,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " What is"
+    },
+    {
+      "eventIdx": 661,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " our"
+    },
+    {
+      "eventIdx": 662,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " risk appetite"
+    },
+    {
+      "eventIdx": 663,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " for autonomous"
+    },
+    {
+      "eventIdx": 664,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 665,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " systems?\n- How do we balance"
+    },
+    {
+      "eventIdx": 666,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " innovation with responsible"
+    },
+    {
+      "eventIdx": 667,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI practices"
+    },
+    {
+      "eventIdx": 668,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "?"
+    },
+    {
+      "eventIdx": 669,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Operational Questions\n\n- What governance"
+    },
+    {
+      "eventIdx": 670,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " structures"
+    },
+    {
+      "eventIdx": 671,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " are"
+    },
+    {
+      "eventIdx": 672,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " most effective for our organization"
+    },
+    {
+      "eventIdx": 673,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "?\n- How do we measure"
+    },
+    {
+      "eventIdx": 674,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " the"
+    },
+    {
+      "eventIdx": 675,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " success of our"
+    },
+    {
+      "eventIdx": 676,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI governance program"
+    },
+    {
+      "eventIdx": 677,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "?\n- What skills"
+    },
+    {
+      "eventIdx": 678,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and capabilities "
+    },
+    {
+      "eventIdx": 679,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "do we need to buil"
+    },
+    {
+      "eventIdx": 680,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d?\n\n### Technical"
+    },
+    {
+      "eventIdx": 681,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Questions\n\n- How do we ensure transparency"
+    },
+    {
+      "eventIdx": 682,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " in complex"
+    },
+    {
+      "eventIdx": 683,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI systems?\n- What monitoring"
+    },
+    {
+      "eventIdx": 684,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and auditing approaches"
+    },
+    {
+      "eventIdx": 685,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " are most effective"
+    },
+    {
+      "eventIdx": 686,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "?\n- How do we manage"
+    },
+    {
+      "eventIdx": 687,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 688,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " governance"
+    },
+    {
+      "eventIdx": 689,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " at scale?\n\n---"
+    },
+    {
+      "eventIdx": 690,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n## Slide 15: Resources"
+    },
+    {
+      "eventIdx": 691,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " an"
+    },
+    {
+      "eventIdx": 692,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "d References\n\n### Key"
+    },
+    {
+      "eventIdx": 693,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Organizations"
+    },
+    {
+      "eventIdx": 694,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n- **Partnership"
+    },
+    {
+      "eventIdx": 695,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " on AI**: Industry collaboration platform"
+    },
+    {
+      "eventIdx": 696,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **AI Now"
+    },
+    {
+      "eventIdx": 697,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Institute**: Research on"
+    },
+    {
+      "eventIdx": 698,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI's"
+    },
+    {
+      "eventIdx": 699,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " social"
+    },
+    {
+      "eventIdx": 700,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " implications"
+    },
+    {
+      "eventIdx": 701,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **Future"
+    },
+    {
+      "eventIdx": 702,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " of"
+    },
+    {
+      "eventIdx": 703,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Humanity Institute**: AI"
+    },
+    {
+      "eventIdx": 704,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " safety"
+    },
+    {
+      "eventIdx": 705,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and governance"
+    },
+    {
+      "eventIdx": 706,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " research\n- **IEEE Standards"
+    },
+    {
+      "eventIdx": 707,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Association**: Technical standards development"
+    },
+    {
+      "eventIdx": 708,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Regulatory"
+    },
+    {
+      "eventIdx": 709,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Resources\n\n- **EU AI Act**:"
+    },
+    {
+      "eventIdx": 710,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Official"
+    },
+    {
+      "eventIdx": 711,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " regulatory"
+    },
+    {
+      "eventIdx": 712,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " framework\n- **NIST AI"
+    },
+    {
+      "eventIdx": 713,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " R"
+    },
+    {
+      "eventIdx": 714,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "MF**: Risk"
+    },
+    {
+      "eventIdx": 715,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " management guidance"
+    },
+    {
+      "eventIdx": 716,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n- **ISO/IEC Standards"
+    },
+    {
+      "eventIdx": 717,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "**: International governance"
+    },
+    {
+      "eventIdx": 718,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " standards\n- **National"
+    },
+    {
+      "eventIdx": 719,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI"
+    },
+    {
+      "eventIdx": 720,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Strategies**: Country-specific approaches"
+    },
+    {
+      "eventIdx": 721,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n### Industry Reports"
+    },
+    {
+      "eventIdx": 722,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n- **McK"
+    },
+    {
+      "eventIdx": 723,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "insey AI"
+    },
+    {
+      "eventIdx": 724,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Governance**:"
+    },
+    {
+      "eventIdx": 725,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Industry"
+    },
+    {
+      "eventIdx": 726,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " best"
+    },
+    {
+      "eventIdx": 727,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " practices\n- **De"
+    },
+    {
+      "eventIdx": 728,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "loitte AI Risk"
+    },
+    {
+      "eventIdx": 729,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Management**: Risk"
+    },
+    {
+      "eventIdx": 730,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " assessment frameworks\n- **P"
+    },
+    {
+      "eventIdx": 731,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "wC AI Governance**: Implementation"
+    },
+    {
+      "eventIdx": 732,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " guidance\n- **Ac"
+    },
+    {
+      "eventIdx": 733,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "centure"
+    },
+    {
+      "eventIdx": 734,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Responsible"
+    },
+    {
+      "eventIdx": 735,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " AI**: Governance"
+    },
+    {
+      "eventIdx": 736,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " metho"
+    },
+    {
+      "eventIdx": 737,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "dologies\n\n---"
+    },
+    {
+      "eventIdx": 738,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "\n\n*"
+    },
+    {
+      "eventIdx": 739,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": "Thank"
+    },
+    {
+      "eventIdx": 740,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " you for your attention."
+    },
+    {
+      "eventIdx": 741,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " Questions"
+    },
+    {
+      "eventIdx": 742,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": " and discussion welcome"
+    },
+    {
+      "eventIdx": 743,
+      "type": "assistantTextDelta",
+      "messageIndex": 1,
+      "preview": ".*"
+    },
+    {
+      "eventIdx": 745,
+      "type": "messageStop",
+      "messageIndex": 1,
+      "stopReason": "end_turn"
+    },
+    {
+      "eventIdx": 746,
+      "type": "metadata",
+      "usage": {
+        "inputTokens": 12217,
+        "outputTokens": 2575,
+        "totalTokens": 14792
+      },
+      "metrics": {
+        "latencyMs": 40533
+      }
+    }
+  ],
+  "usageSnapshots": [
+    {
+      "usage": {
+        "inputTokens": 12217,
+        "outputTokens": 2575,
+        "totalTokens": 14792
+      },
+      "metrics": {
+        "latencyMs": 40533
+      }
+    }
+  ],
+  "artifacts": [],
+  "finalText": "# Autonomous AI Governance\n## Frameworks, Challenges, and Future Directions\n\n---\n\n## Slide 1: Introduction\n\n### What is Autonomous AI Governance?\n\n- **Definition**: The systematic approach to managing, overseeing, and controlling AI systems that operate with minimal human intervention\n- **Scope**: Encompasses technical, ethical, legal, and operational dimensions\n- **Goal**: Ensure AI systems remain aligned with human values and organizational objectives while operating autonomously\n\n### Why It Matters\n\n- AI systems increasingly make decisions without human oversight\n- Growing complexity and capability of autonomous systems\n- Need for accountability and transparency in AI decision-making\n- Regulatory compliance and risk management requirements\n\n---\n\n## Slide 2: Current Governance Landscape\n\n### Regulatory Environment\n\n- **EU AI Act**: Comprehensive framework for AI regulation\n- **NIST AI Risk Management Framework**: US-based risk assessment approach\n- **ISO/IEC 23053**: Framework for AI risk management\n- **Sector-specific regulations**: Healthcare, finance, transportation\n\n### Industry Standards\n\n- **IEEE Standards**: Ethical design and algorithmic accountability\n- **Partnership on AI**: Industry collaboration on best practices\n- **AI Ethics Guidelines**: Company-specific governance frameworks\n- **Open Source Initiatives**: Community-driven governance models\n\n---\n\n## Slide 3: Key Governance Frameworks\n\n### Multi-Layered Approach\n\n#### 1. Strategic Layer\n- **Board Oversight**: Executive accountability for AI governance\n- **Risk Appetite**: Defining acceptable levels of AI-related risk\n- **Policy Framework**: High-level principles and guidelines\n\n#### 2. Operational Layer\n- **AI Ethics Committees**: Cross-functional governance bodies\n- **Risk Assessment Processes**: Systematic evaluation of AI systems\n- **Compliance Monitoring**: Ongoing oversight and auditing\n\n#### 3. Technical Layer\n- **Model Governance**: Version control, testing, validation\n- **Data Governance**: Quality, privacy, bias management\n- **Infrastructure Controls**: Security, monitoring, logging\n\n---\n\n## Slide 4: Risk Assessment Framework\n\n### Risk Categories\n\n#### Technical Risks\n- **Model Drift**: Performance degradation over time\n- **Adversarial Attacks**: Malicious manipulation of AI systems\n- **System Failures**: Unexpected behaviors or crashes\n- **Data Quality Issues**: Biased or corrupted training data\n\n#### Operational Risks\n- **Decision Transparency**: Explainability of AI decisions\n- **Human-AI Interaction**: Appropriate levels of human oversight\n- **Scalability Challenges**: Managing AI systems at scale\n- **Integration Complexity**: Compatibility with existing systems\n\n#### Regulatory Risks\n- **Compliance Violations**: Failure to meet regulatory requirements\n- **Legal Liability**: Accountability for AI-driven decisions\n- **Privacy Breaches**: Unauthorized use of personal data\n- **Discrimination**: Biased outcomes affecting protected groups\n\n---\n\n## Slide 5: Accountability Mechanisms\n\n### Human-in-the-Loop (HITL)\n\n- **Meaningful Human Control**: Ensuring humans retain decision authority\n- **Override Capabilities**: Ability to intervene in AI processes\n- **Escalation Procedures**: Clear pathways for human intervention\n- **Competency Requirements**: Training for human operators\n\n### Algorithmic Auditing\n\n- **Regular Assessments**: Periodic evaluation of AI system performance\n- **Bias Testing**: Systematic detection of discriminatory outcomes\n- **Performance Monitoring**: Continuous tracking of key metrics\n- **Third-Party Validation**: Independent verification of AI systems\n\n### Documentation and Traceability\n\n- **Model Cards**: Standardized documentation of AI models\n- **Decision Logs**: Audit trails of AI-driven decisions\n- **Data Lineage**: Tracking data sources and transformations\n- **Version Control**: Managing changes to AI systems over time\n\n---\n\n## Slide 6: Technical Controls\n\n### Model Governance\n\n#### Development Phase\n- **Ethical Review**: Assessment of potential societal impacts\n- **Bias Testing**: Evaluation for discriminatory outcomes\n- **Robustness Testing**: Stress testing under various conditions\n- **Security Assessment**: Vulnerability analysis and mitigation\n\n#### Deployment Phase\n- **Staged Rollout**: Gradual deployment with monitoring\n- **A/B Testing**: Comparative evaluation of model versions\n- **Performance Baselines**: Establishing expected behavior patterns\n- **Rollback Procedures**: Ability to revert to previous versions\n\n#### Operations Phase\n- **Continuous Monitoring**: Real-time performance tracking\n- **Drift Detection**: Identification of model degradation\n- **Feedback Loops**: Incorporation of operational learnings\n- **Regular Retraining**: Updating models with new data\n\n---\n\n## Slide 7: Data Governance\n\n### Data Quality Management\n\n- **Data Validation**: Ensuring accuracy and completeness\n- **Bias Detection**: Identifying and mitigating data biases\n- **Privacy Protection**: Implementing data anonymization techniques\n- **Consent Management**: Tracking and honoring data usage permissions\n\n### Data Lifecycle Management\n\n- **Collection Standards**: Ethical and legal data acquisition\n- **Storage Security**: Protecting data at rest and in transit\n- **Access Controls**: Role-based permissions for data access\n- **Retention Policies**: Appropriate data lifecycle management\n- **Deletion Procedures**: Secure data disposal when required\n\n---\n\n## Slide 8: Organizational Structure\n\n### Governance Bodies\n\n#### AI Governance Committee\n- **Composition**: Cross-functional leadership team\n- **Responsibilities**: Strategic oversight and policy development\n- **Decision Authority**: Approval of high-risk AI initiatives\n- **Reporting**: Regular updates to board and executives\n\n#### AI Ethics Board\n- **Composition**: Internal and external ethics experts\n- **Responsibilities**: Ethical review of AI applications\n- **Advisory Role**: Guidance on ethical considerations\n- **Independence**: Autonomous decision-making authority\n\n#### Technical Review Panels\n- **Composition**: Technical experts and domain specialists\n- **Responsibilities**: Technical validation and risk assessment\n- **Scope**: Model architecture, data quality, security\n- **Frequency**: Regular reviews throughout AI lifecycle\n\n---\n\n## Slide 9: Implementation Challenges\n\n### Technical Challenges\n\n- **Complexity**: Managing sophisticated AI systems at scale\n- **Interpretability**: Understanding AI decision-making processes\n- **Integration**: Incorporating governance into existing workflows\n- **Standardization**: Lack of universal governance standards\n\n### Organizational Challenges\n\n- **Cultural Change**: Shifting mindsets toward responsible AI\n- **Resource Allocation**: Investing in governance capabilities\n- **Skill Gaps**: Building AI governance expertise\n- **Change Management**: Adapting processes and procedures\n\n### Regulatory Challenges\n\n- **Evolving Landscape**: Keeping pace with changing regulations\n- **Jurisdictional Differences**: Managing global compliance requirements\n- **Interpretation**: Understanding regulatory intent and application\n- **Enforcement**: Preparing for regulatory scrutiny and audits\n\n---\n\n## Slide 10: Best Practices\n\n### Governance Design Principles\n\n#### 1. Risk-Based Approach\n- Prioritize governance efforts based on risk assessment\n- Implement controls proportionate to potential impact\n- Focus resources on highest-risk AI applications\n\n#### 2. Transparency and Explainability\n- Maintain clear documentation of AI systems\n- Provide explanations for AI-driven decisions\n- Enable stakeholder understanding of AI processes\n\n#### 3. Continuous Improvement\n- Regularly review and update governance frameworks\n- Incorporate lessons learned from AI deployments\n- Adapt to changing technology and regulatory landscape\n\n#### 4. Stakeholder Engagement\n- Involve diverse perspectives in governance decisions\n- Engage with regulators, customers, and civil society\n- Build trust through transparent communication\n\n---\n\n## Slide 11: Emerging Trends\n\n### Technology Trends\n\n- **Federated Learning**: Distributed AI training approaches\n- **Explainable AI**: Improved interpretability techniques\n- **AI Safety Research**: Advanced safety and alignment methods\n- **Automated Governance**: AI-powered governance tools\n\n### Regulatory Trends\n\n- **Global Harmonization**: Convergence of international standards\n- **Sector-Specific Rules**: Tailored regulations for different industries\n- **Liability Frameworks**: Clarification of legal responsibility\n- **Certification Programs**: Standardized AI system validation\n\n### Industry Trends\n\n- **AI Governance Platforms**: Integrated governance solutions\n- **Third-Party Auditing**: Independent AI assessment services\n- **Insurance Products**: AI-specific risk coverage\n- **Professional Standards**: AI governance certifications\n\n---\n\n## Slide 12: Future Directions\n\n### Short-Term (1-2 years)\n\n- **Regulatory Compliance**: Adapting to new AI regulations\n- **Tool Development**: Building governance infrastructure\n- **Process Standardization**: Establishing consistent practices\n- **Skill Building**: Training governance professionals\n\n### Medium-Term (3-5 years)\n\n- **Automated Governance**: AI-powered governance tools\n- **Industry Standards**: Mature governance frameworks\n- **Global Coordination**: International governance alignment\n- **Advanced Auditing**: Sophisticated assessment techniques\n\n### Long-Term (5+ years)\n\n- **Autonomous Governance**: Self-governing AI systems\n- **Predictive Risk Management**: Proactive risk identification\n- **Ecosystem Integration**: Seamless governance across AI lifecycle\n- **Societal Integration**: AI governance as social infrastructure\n\n---\n\n## Slide 13: Key Takeaways\n\n### Critical Success Factors\n\n1. **Leadership Commitment**: Executive support for governance initiatives\n2. **Cross-Functional Collaboration**: Integration across organizational silos\n3. **Continuous Learning**: Adaptation to evolving AI landscape\n4. **Stakeholder Engagement**: Building trust and transparency\n5. **Technical Excellence**: Robust implementation of governance controls\n\n### Action Items\n\n- Assess current AI governance maturity\n- Develop risk-based governance framework\n- Establish governance bodies and processes\n- Implement technical controls and monitoring\n- Build organizational capabilities and culture\n- Engage with regulatory and industry developments\n\n---\n\n## Slide 14: Questions for Discussion\n\n### Strategic Questions\n\n- How does AI governance align with organizational strategy?\n- What is our risk appetite for autonomous AI systems?\n- How do we balance innovation with responsible AI practices?\n\n### Operational Questions\n\n- What governance structures are most effective for our organization?\n- How do we measure the success of our AI governance program?\n- What skills and capabilities do we need to build?\n\n### Technical Questions\n\n- How do we ensure transparency in complex AI systems?\n- What monitoring and auditing approaches are most effective?\n- How do we manage AI governance at scale?\n\n---\n\n## Slide 15: Resources and References\n\n### Key Organizations\n\n- **Partnership on AI**: Industry collaboration platform\n- **AI Now Institute**: Research on AI's social implications\n- **Future of Humanity Institute**: AI safety and governance research\n- **IEEE Standards Association**: Technical standards development\n\n### Regulatory Resources\n\n- **EU AI Act**: Official regulatory framework\n- **NIST AI RMF**: Risk management guidance\n- **ISO/IEC Standards**: International governance standards\n- **National AI Strategies**: Country-specific approaches\n\n### Industry Reports\n\n- **McKinsey AI Governance**: Industry best practices\n- **Deloitte AI Risk Management**: Risk assessment frameworks\n- **PwC AI Governance**: Implementation guidance\n- **Accenture Responsible AI**: Governance methodologies\n\n---\n\n*Thank you for your attention. Questions and discussion welcome.*"
+}

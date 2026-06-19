@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-04-29T15:22:36.938068+00:00",
+  "runs": 10,
+  "pass": 10,
+  "fail": 0,
+  "summary": {
+    "Enterprise_ResearchOps_IAM": {
+      "runs": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "Enterprise_LongContextAudit_IAM": {
+      "runs": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "Enterprise_WebDocQA_IAM": {
+      "runs": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "Enterprise_SecureGateway_JWT": {
+      "runs": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "Enterprise_OrderOps_JWT": {
+      "runs": 2,
+      "pass": 2,
+      "fail": 0
+    }
+  },
+  "rows": [
+    {
+      "harness": "Enterprise_ResearchOps_IAM",
+      "mode": "IAM",
+      "run": 1,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 6532,
+      "detail": "I am Enterprise_ResearchOps_IAM, an enterprise research and operations copilot with access to web search, browser automation, code interpretation, shell command"
+    },
+    {
+      "harness": "Enterprise_ResearchOps_IAM",
+      "mode": "IAM",
+      "run": 2,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 6081,
+      "detail": "I am Enterprise_ResearchOps_IAM, an enterprise research and operations copilot with access to web search, browser automation, code interpretation, shell command"
+    },
+    {
+      "harness": "Enterprise_LongContextAudit_IAM",
+      "mode": "IAM",
+      "run": 1,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 5591,
+      "detail": "I am Enterprise_LongContextAudit_IAM, a long-context audit copilot ready to perform evidence-based analysis with explicit tool usage, memory preservation, and a"
+    },
+    {
+      "harness": "Enterprise_LongContextAudit_IAM",
+      "mode": "IAM",
+      "run": 2,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 5744,
+      "detail": "I am Enterprise_LongContextAudit_IAM, a long-context audit copilot ready to perform evidence-based analysis with explicit tool usage, memory preservation, and a"
+    },
+    {
+      "harness": "Enterprise_WebDocQA_IAM",
+      "mode": "IAM",
+      "run": 1,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 5609,
+      "detail": "I am Enterprise_WebDocQA_IAM, ready to perform web and document QA operations with browser validation, extraction, and artifact generation capabilities using av"
+    },
+    {
+      "harness": "Enterprise_WebDocQA_IAM",
+      "mode": "IAM",
+      "run": 2,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 5504,
+      "detail": "I am Enterprise_WebDocQA_IAM, ready to perform web and document QA operations with browser validation, extraction, and artifact generation capabilities using av"
+    },
+    {
+      "harness": "Enterprise_SecureGateway_JWT",
+      "mode": "JWT",
+      "run": 1,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 6632,
+      "detail": "\u0000\u0000\u0000v\u0000\u0000\u0000R\u000b:event-type\u0007\u0000\fmessageStart\r:content-type\u0007\u0000\u0010application/json\r:message-type\u0007\u0000\u0005event{\"role\":\"assistant\"}o\u0159\u0000\u0000\u0000\u0000\u0000\u0000W\u0006F\u000b:event-type\u0007\u0000\u0011contentBlockDel"
+    },
+    {
+      "harness": "Enterprise_SecureGateway_JWT",
+      "mode": "JWT",
+      "run": 2,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 6253,
+      "detail": "\u0000\u0000\u0000v\u0000\u0000\u0000R\u000b:event-type\u0007\u0000\fmessageStart\r:content-type\u0007\u0000\u0010application/json\r:message-type\u0007\u0000\u0005event{\"role\":\"assistant\"}o\u0159\u0000\u0000\u0000\u0000\u0000\u0000W\u0006F\u000b:event-type\u0007\u0000\u0011contentBlockDel"
+    },
+    {
+      "harness": "Enterprise_OrderOps_JWT",
+      "mode": "JWT",
+      "run": 1,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 11543,
+      "detail": "\u0000\u0000\u0000v\u0000\u0000\u0000R\u000b:event-type\u0007\u0000\fmessageStart\r:content-type\u0007\u0000\u0010application/json\r:message-type\u0007\u0000\u0005event{\"role\":\"assistant\"}o\u0159\u0000\u0000\u0000\u0000\u0000\u0000W{\u000b:event-type\u0007\u0000\u0011contentBlockDel"
+    },
+    {
+      "harness": "Enterprise_OrderOps_JWT",
+      "mode": "JWT",
+      "run": 2,
+      "pass": true,
+      "status": 200,
+      "elapsedMs": 10086,
+      "detail": "\u0000\u0000\u0000v\u0000\u0000\u0000R\u000b:event-type\u0007\u0000\fmessageStart\r:content-type\u0007\u0000\u0010application/json\r:message-type\u0007\u0000\u0005event{\"role\":\"assistant\"}o\u0159\u0000\u0000\u0000\u0000\u0000\u0000W{\u000b:event-type\u0007\u0000\u0011contentBlockDel"
+    }
+  ]
+}

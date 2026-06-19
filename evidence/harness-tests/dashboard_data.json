@@ -1,0 +1,434 @@
+{
+  "harnesses": [
+    {
+      "name": "Enterprise_ResearchOps_IAM",
+      "objective": "Enterprise research + operations assistant under IAM auth.",
+      "status": "READY",
+      "harnessId": "Enterprise_ResearchOps_IAM-qdm88SEkO2",
+      "tools": 4,
+      "skills": 4,
+      "model": "eu.anthropic.claude-sonnet-4-20250514-v1:0",
+      "maxIterations": 130,
+      "maxTokens": 8192,
+      "timeoutSeconds": 600,
+      "truncation": "sliding_window",
+      "memoryArn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:memory/HarnessGlobalMemory-n2pkkh9O4R",
+      "retrievalCount": 7,
+      "distinctStrategyIds": 4,
+      "authType": "IAM (default)",
+      "allowedClients": [],
+      "executionRoleArn": "arn:aws:iam::864981725293:role/HarnessExecutionRole"
+    },
+    {
+      "name": "Enterprise_LongContextAudit_IAM",
+      "objective": "Long-context audit assistant optimized for summarization workflows.",
+      "status": "READY",
+      "harnessId": "Enterprise_LongContextAudit_IAM-qO68sazK9q",
+      "tools": 4,
+      "skills": 4,
+      "model": "eu.anthropic.claude-sonnet-4-20250514-v1:0",
+      "maxIterations": 130,
+      "maxTokens": 8192,
+      "timeoutSeconds": 600,
+      "truncation": "summarization",
+      "memoryArn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:memory/HarnessGlobalMemory-n2pkkh9O4R",
+      "retrievalCount": 7,
+      "distinctStrategyIds": 4,
+      "authType": "IAM (default)",
+      "allowedClients": [],
+      "executionRoleArn": "arn:aws:iam::864981725293:role/HarnessExecutionRole"
+    },
+    {
+      "name": "Enterprise_WebDocQA_IAM",
+      "objective": "Web and document QA assistant for browser/doc artifacts.",
+      "status": "READY",
+      "harnessId": "Enterprise_WebDocQA_IAM-vfQvnj4N1L",
+      "tools": 4,
+      "skills": 4,
+      "model": "eu.anthropic.claude-sonnet-4-20250514-v1:0",
+      "maxIterations": 130,
+      "maxTokens": 8192,
+      "timeoutSeconds": 600,
+      "truncation": "sliding_window",
+      "memoryArn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:memory/HarnessGlobalMemory-n2pkkh9O4R",
+      "retrievalCount": 7,
+      "distinctStrategyIds": 4,
+      "authType": "IAM (default)",
+      "allowedClients": [],
+      "executionRoleArn": "arn:aws:iam::864981725293:role/HarnessExecutionRole"
+    },
+    {
+      "name": "Enterprise_SecureGateway_JWT",
+      "objective": "JWT-protected secure gateway assistant with auditable execution.",
+      "status": "READY",
+      "harnessId": "Enterprise_SecureGateway_JWT-QRMa14JO4M",
+      "tools": 4,
+      "skills": 4,
+      "model": "eu.anthropic.claude-sonnet-4-20250514-v1:0",
+      "maxIterations": 130,
+      "maxTokens": 8192,
+      "timeoutSeconds": 600,
+      "truncation": "sliding_window",
+      "memoryArn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:memory/HarnessGlobalMemory-n2pkkh9O4R",
+      "retrievalCount": 7,
+      "distinctStrategyIds": 4,
+      "authType": "CUSTOM_JWT",
+      "allowedClients": [
+        "704m3sbaotvomoo5vksuu0nhkj"
+      ],
+      "executionRoleArn": "arn:aws:iam::864981725293:role/harness-oauth-demo-auto-harness-role"
+    },
+    {
+      "name": "Enterprise_OrderOps_JWT",
+      "objective": "JWT-protected order operations assistant integrated with order gateway.",
+      "status": "READY",
+      "harnessId": "Enterprise_OrderOps_JWT-y4YZ2w3pHe",
+      "tools": 4,
+      "skills": 4,
+      "model": "eu.anthropic.claude-sonnet-4-20250514-v1:0",
+      "maxIterations": 120,
+      "maxTokens": 8192,
+      "timeoutSeconds": 600,
+      "truncation": "sliding_window",
+      "memoryArn": "arn:aws:bedrock-agentcore:eu-central-1:864981725293:memory/HarnessGlobalMemory-n2pkkh9O4R",
+      "retrievalCount": 7,
+      "distinctStrategyIds": 4,
+      "authType": "CUSTOM_JWT",
+      "allowedClients": [
+        "704m3sbaotvomoo5vksuu0nhkj"
+      ],
+      "executionRoleArn": "arn:aws:iam::864981725293:role/harness-oauth-demo-auto-harness-role"
+    }
+  ],
+  "testSummary": {
+    "totalRuns": 10,
+    "totalPass": 10,
+    "totalFail": 0,
+    "p50": 6167.0,
+    "p90": 10086,
+    "p95": 10086,
+    "max": 11543
+  },
+  "performanceByHarness": [
+    {
+      "name": "Enterprise_ResearchOps_IAM",
+      "runs": 2,
+      "pass": 2,
+      "fail": 0,
+      "p50": 6306.5,
+      "p90": 6081,
+      "max": 6532
+    },
+    {
+      "name": "Enterprise_LongContextAudit_IAM",
+      "runs": 2,
+      "pass": 2,
+      "fail": 0,
+      "p50": 5667.5,
+      "p90": 5591,
+      "max": 5744
+    },
+    {
+      "name": "Enterprise_WebDocQA_IAM",
+      "runs": 2,
+      "pass": 2,
+      "fail": 0,
+      "p50": 5556.5,
+      "p90": 5504,
+      "max": 5609
+    },
+    {
+      "name": "Enterprise_SecureGateway_JWT",
+      "runs": 2,
+      "pass": 2,
+      "fail": 0,
+      "p50": 6442.5,
+      "p90": 6253,
+      "max": 6632
+    },
+    {
+      "name": "Enterprise_OrderOps_JWT",
+      "runs": 2,
+      "pass": 2,
+      "fail": 0,
+      "p50": 10814.5,
+      "p90": 10086,
+      "max": 11543
+    }
+  ],
+  "strategies": [
+    {
+      "name": "episodic_strategy",
+      "type": "EPISODIC",
+      "strategyId": "episodic_strategy-GMHDc024r3",
+      "namespaceTemplates": [
+        "/strategies/{memoryStrategyId}/actors/{actorId}/session/{sessionId}/"
+      ]
+    },
+    {
+      "name": "preferences_strategy",
+      "type": "USER_PREFERENCE",
+      "strategyId": "preferences_strategy-RbVh4GFzmY",
+      "namespaceTemplates": [
+        "/preferences/{actorId}/"
+      ]
+    },
+    {
+      "name": "semantic_strategy",
+      "type": "SEMANTIC",
+      "strategyId": "semantic_strategy-dKMw6938B4",
+      "namespaceTemplates": [
+        "/semantic/{actorId}/"
+      ]
+    },
+    {
+      "name": "summary_strategy",
+      "type": "SUMMARIZATION",
+      "strategyId": "summary_strategy-CtrwU26TXD",
+      "namespaceTemplates": [
+        "/summary/{actorId}/{sessionId}/"
+      ]
+    }
+  ],
+  "notebooks": [
+    {
+      "label": "GettingStarted",
+      "notebook": "00-getting-started/01_getting_started_bedrock.ipynb",
+      "status": "PASS",
+      "checkCount": 3,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "NodeContainer",
+      "notebook": "01-advanced-examples/01-custom-containers/01_custom_container_node.ipynb",
+      "status": "PASS",
+      "checkCount": 4,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "container_node",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "GoContainer",
+      "notebook": "01-advanced-examples/01-custom-containers/03_custom_container_go.ipynb",
+      "status": "PASS",
+      "checkCount": 4,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "container_go",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "ExecLimits",
+      "notebook": "01-advanced-examples/03-execution-limits/03_execution_limits.ipynb",
+      "status": "PASS",
+      "checkCount": 4,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "limits",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "MCPIntegration",
+      "notebook": "01-advanced-examples/04-mcp-integration/04_mcp_integration.ipynb",
+      "status": "PASS",
+      "checkCount": 4,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "mcp_tool",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "SkillsDemo",
+      "notebook": "01-advanced-examples/05-agent-skills/05_agent_skills.ipynb",
+      "status": "PASS",
+      "checkCount": 4,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "skills_cfg",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "OAuthHarness",
+      "notebook": "01-advanced-examples/07-oauth/harness_oauth_gateway.ipynb",
+      "status": "PASS",
+      "checkCount": 6,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "authorizer_cfg",
+          true
+        ],
+        [
+          "gateway_tool",
+          true
+        ],
+        [
+          "outbound_oauth_cfg",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "TravelGuideAgent",
+      "notebook": "02-use-cases/01-travel-agent/01_travel_guide_agent.ipynb",
+      "status": "PASS",
+      "checkCount": 5,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "travel_tools",
+          true
+        ],
+        [
+          "memory_attached",
+          true
+        ]
+      ]
+    },
+    {
+      "label": "WebAppTester",
+      "notebook": "02-use-cases/02-webapp-visual-testing/02_webapp_visual_testing_agent.ipynb",
+      "status": "PASS",
+      "checkCount": 6,
+      "checks": [
+        [
+          "ready",
+          true
+        ],
+        [
+          "model_set",
+          true
+        ],
+        [
+          "system_prompt",
+          true
+        ],
+        [
+          "webapp_tools",
+          true
+        ],
+        [
+          "webapp_container",
+          true
+        ],
+        [
+          "memory_attached",
+          true
+        ]
+      ]
+    }
+  ],
+  "artifacts": [
+    ".omx/descriptive_harnesses_created.json",
+    ".omx/descriptive_harnesses_test_report.json",
+    ".omx/memory_strategies_expanded.json",
+    ".omx/notebook_audit_report.json",
+    ".omx/old_harnesses_removed.json"
+  ]
+}

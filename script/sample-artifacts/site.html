@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nordic Eco Tourism</title>
+  <style>
+    :root { --bg:#0b1220; --fg:#e6edf7; --accent:#66d9ef; --card:#121b2d; }
+    body { margin:0; font-family: ui-sans-serif, system-ui; background:linear-gradient(180deg,#0b1220,#101a2e); color:var(--fg); }
+    .wrap { max-width:960px; margin:0 auto; padding:32px 20px 64px; }
+    .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:20px; align-items:center; }
+    .card { background:var(--card); border:1px solid #1e2a44; border-radius:16px; padding:20px; }
+    h1 { margin:0 0 10px; font-size:2rem; }
+    .muted { color:#a6b4d1; line-height:1.6; }
+    img { width:100%; border-radius:14px; border:1px solid #2b3b5e; }
+    @media (max-width: 860px) { .hero { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <article class="card">
+        <h1>Nordic Eco Tourism</h1>
+        <p class="muted">Explore low-impact routes, local stays, and community-led experiences with clear practical planning.</p>
+      </article>
+      <article class="card">
+        <img src="hero.svg" alt="Aurora-themed travel hero illustration" />
+      </article>
+    </section>
+  </div>
+</body>
+</html>
