@@ -4,4 +4,4 @@ __pycache__/
 .DS_Store
 
 # local runtime output
-app/local/runs/*
+examples/collab-chat-ui/runs/*

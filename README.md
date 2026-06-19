@@ -1,86 +1,71 @@
 # AgentCore Harness Memory Continuity
 
-Support repo for the article `Harness Message Orchestration and Shared Memory Continuity`.
+![Harness continuity hero](./docs/article/assets/01-hero-continuity-bridge.png)
 
-This repo is organized around the actual things you need:
+> Reference repository for the article on multi-user Bedrock AgentCore Harness orchestration with shared channel memory, per-user session isolation, and evidence-first validation.
 
-- `article/`
-  Published article bundle: [index.html](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/article/index.html), [source.md](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/article/source.md), and all image assets.
-- `app/`
-  Two versions of the collaborative UI.
-  `app/local/` is the local evidence-first version.
-  `app/deploy/` is the AWS deployable version with CDK + Docker.
-- `script/`
-  Deterministic 3-user shared-memory flow without the UI.
-- `registry/`
-  Custom-container example covering public ECR, private ECR, and OCI registries.
-- `evidence/`
-  Work reports, harness test reports, and sample run outputs.
-- `playbooks/`
-  Minimal validation instructions.
-- `shared/`
-  Shared boto3 client helper.
+![Status](https://img.shields.io/badge/status-reference%20repo-brightgreen.svg)
+![Article](https://img.shields.io/badge/article-included-blue.svg)
+![Examples](https://img.shields.io/badge/examples-runnable-orange.svg)
 
-## Start here
+## Problem & Scope
 
-If you want to understand the article, read these in order:
+Most Harness demos prove only that one prompt can return one answer.
 
-1. [article/index.html](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/article/index.html)
-2. [app/local/app.py](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/app/local/app.py)
-3. [app/local/static/index.html](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/app/local/static/index.html)
-4. [app/local/sample-run](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/app/local/sample-run)
-5. [script/run.py](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/script/run.py)
-6. [evidence/reports](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/evidence/reports)
+This repository focuses on the harder production question:
 
-## What each area is for
+- how do multiple users collaborate through one Harness,
+- keep isolated runtime sessions,
+- share one channel memory timeline,
+- and leave behind enough evidence to verify that the collaboration was actually correct?
 
-### `article/`
+The repository packages the article, the runnable examples behind it, and the supporting infrastructure used in the tests.
 
-The article bundle with local images. This is the cleanest shareable artifact.
+## What This Repo Contains
 
-### `app/local/`
+### Shared-Memory Collaboration Examples
 
-The main local implementation behind the article:
+- `examples/collab-chat-ui/`
+  Local operational console for the 3-user flow used in the article.
+- `examples/collaborative-multi-user/`
+  Scripted deterministic version of the same pattern.
 
-- shared actor memory by channel
-- isolated runtime session per user
-- typed artifacts under the sample run
-- UI-driven 3-user orchestration
+### Documentation & Evidence
 
-### `app/deploy/`
+- `docs/article/`
+  Published article bundle and image assets.
+- `docs/evidence/`
+  Harness test reports and work reports.
+- `docs/SETUP.md`
+  Minimal environment and run instructions.
+- `docs/EXAMPLES.md`
+  Runnable example guide.
+- `docs/ARCHITECTURE.md`
+  High-level repository and runtime model.
 
-The AWS lane:
+### Deployment & Registry Support
 
-- `cdk/` provisions the deploy stack
-- `docker/` is the container build context
-- `docker/app.py` and `docker/static/index.html` are the deploy copy of the UI
+- `infra/cdk/`
+  AWS CDK deployment lane.
+- `infra/docker/`
+  Deployable container version of the collaboration UI.
+- `infra/registry/`
+  Custom container / registry integration example.
 
-This is also the part that supports registry and container publishing workflows.
+### Shared Helpers
 
-### `script/`
+- `lib/`
+  Shared AWS helper code used across the examples.
 
-Compact CLI-style implementation of the same shared-memory collaboration pattern.
+## Quick Start
 
-### `registry/`
+### Prerequisites
 
-The concrete registry-related example in this codebase:
+- Python 3.11+
+- AWS credentials
+- An existing Bedrock AgentCore Harness ID
 
-- [custom_container_cli.py](/Users/john.ruiz/.claude/worktrees/agentcore-samples/feat-agentcore-harness/github-agentcore-harness-memory-continuity/registry/custom_container_cli.py)
-
-It demonstrates harness execution with:
-
-- public ECR
-- private ECR
-- any OCI-compliant registry
-
-### `evidence/`
-
-Contains only the proof we actually need:
-
-- `reports/` for work reports tied to the article
-- `harness-tests/` for broader harness validation summaries
-
-## Quick run
+### Install
 
 ```bash
 python3 -m venv .venv
@@ -88,19 +73,19 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Run local UI:
+### Run The Local UI
 
 ```bash
-cd app/local
+cd examples/collab-chat-ui
 python3 app.py
 ```
 
 Open `http://127.0.0.1:8787`.
 
-Run deterministic script:
+### Run The Scripted Flow
 
 ```bash
-python3 script/run.py \
+python3 examples/collaborative-multi-user/run.py \
   --harness-id <HARNESS_ID> \
   --channel-id demo-room \
   --site-topic "Nordic Eco Tourism" \
@@ -108,11 +93,86 @@ python3 script/run.py \
   --image-brief "hero image with aurora sky and modern travel UI"
 ```
 
-## Important drift
+## Repository Structure
 
-There are still two collab UI variants in this repo:
+```text
+agentcore-harness-memory-continuity/
+├── docs/
+│   ├── article/
+│   ├── evidence/
+│   ├── ARCHITECTURE.md
+│   ├── EXAMPLES.md
+│   ├── IMAGE_GENERATION.md
+│   └── SETUP.md
+├── examples/
+│   ├── collab-chat-ui/
+│   └── collaborative-multi-user/
+├── infra/
+│   ├── cdk/
+│   ├── docker/
+│   └── registry/
+├── lib/
+├── requirements.txt
+└── README.md
+```
 
-- `app/local/` uses the newer local flow
-- `app/deploy/docker/` still keeps the explicit deploy-oriented integration path
+## System Architecture
 
-That drift is real. This repo makes it visible instead of hiding it.
+The collaboration model has three key scopes:
+
+1. `channel_id`
+   Shared collaboration room.
+2. `actor_id`
+   Shared semantic memory identity derived from the channel.
+3. `runtimeSessionId`
+   Per-user isolated execution thread.
+
+That split is the core of the repository:
+
+- collaboration is shared at the memory level
+- execution is isolated at the runtime-session level
+- evidence is written per run so the result can be inspected after the fact
+
+For a fuller walkthrough, see [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md).
+
+## Documentation Map
+
+| Document | Purpose |
+| --- | --- |
+| [docs/article/index.html](./docs/article/index.html) | Published article bundle |
+| [docs/article/source.md](./docs/article/source.md) | Article source |
+| [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) | Runtime model and repo map |
+| [docs/SETUP.md](./docs/SETUP.md) | Installation and execution |
+| [docs/EXAMPLES.md](./docs/EXAMPLES.md) | Example entry points |
+| [docs/IMAGE_GENERATION.md](./docs/IMAGE_GENERATION.md) | Image workflow using `gpt-image-2` |
+
+## Important Note On The Two UI Lanes
+
+This repository intentionally keeps both collaboration UI variants:
+
+- `examples/collab-chat-ui/`
+  Local evidence-first version used to analyze runs.
+- `infra/docker/`
+  Deploy-oriented version used in the AWS packaging lane.
+
+They are related, but not identical. The drift is real and is exposed rather than hidden.
+
+## Evidence
+
+If you want proof before code reading, start here:
+
+- `examples/collab-chat-ui/sample-run/`
+- `examples/collaborative-multi-user/sample-artifacts/`
+- `examples/collaborative-multi-user/cloud-sample/`
+- `docs/evidence/harness-tests/`
+- `docs/evidence/reports/`
+
+## Image Notes
+
+The article image set is stored under `docs/article/assets/`.
+
+For future revisions, this repo standardizes on:
+
+- `gpt-image-2`
+
+Prompts and generation logs live beside the image assets.

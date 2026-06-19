@@ -32,9 +32,9 @@ from pathlib import Path
 from typing import Any
 
 # Make project helpers importable
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from shared.client import get_agentcore_client, get_agentcore_control_client
+from lib.client import get_agentcore_client, get_agentcore_control_client
 
 
 DEFAULT_HARNESS_ID = "Enterprise_ResearchOps_IAM-qdm88SEkO2"
@@ -581,7 +581,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--image-brief", default=DEFAULT_IMAGE_BRIEF, help="Brief for user3 image")
     parser.add_argument(
         "--artifact-dir",
-        default="02-use-cases/04-collaborative-multi-user/artifacts",
+        default="examples/collaborative-multi-user/artifacts",
         help="Directory where generated artifacts/report are saved",
     )
     parser.add_argument("--timeout-seconds", type=int, default=45, help="Invoke timeout per user task")

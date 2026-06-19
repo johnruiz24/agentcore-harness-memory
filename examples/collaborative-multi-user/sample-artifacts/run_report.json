@@ -111,9 +111,9 @@
     "missing_markers": []
   },
   "artifacts": {
-    "site": "02-use-cases/04-collaborative-multi-user/artifacts/site.html",
-    "deck": "02-use-cases/04-collaborative-multi-user/artifacts/deck.md",
-    "image": "02-use-cases/04-collaborative-multi-user/artifacts/hero.svg"
+    "site": "examples/collaborative-multi-user/sample-artifacts/site.html",
+    "deck": "examples/collaborative-multi-user/sample-artifacts/deck.md",
+    "image": "examples/collaborative-multi-user/sample-artifacts/hero.svg"
   },
   "raw_model_outputs": {
     "user1": "I'll create a complete single-file HTML landing page about Nordic Eco Tourism. Let me use the code interpreter to generate this for you.",

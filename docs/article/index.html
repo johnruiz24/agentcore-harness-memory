@@ -814,7 +814,7 @@ for invoking agent behavior with actor/session scoping and optional
 memory integration.</p>
 <p>In this repository, it is the message-orchestration substrate behind
 a local collaborative test console.</p>
-<p>The server (<code>02-use-cases/05-collab-chat-ui/app.py</code>)
+<p>The server (<code>examples/collab-chat-ui/app.py</code>)
 provides:</p>
 <ul>
 <li>control-plane harness metadata resolution,</li>
@@ -1123,7 +1123,7 @@ Runbook: From Setup To Verified Completion</h2>
 <h3 id="step-1-start-server-in-target-worktree">Step 1: Start server in
 target worktree</h3>
 <div class="sourceCode" id="cb1"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> 02-use-cases/05-collab-chat-ui</span>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> examples/collab-chat-ui</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> app.py</span></code></pre></div>
 <p>Expected:</p>
 <ul>
@@ -1269,7 +1269,7 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb6-1"><a hr
 <h2 id="real-evidence-path-in-this-repository">Real Evidence Path In
 This Repository</h2>
 <p>Primary run evidence (sample used in analysis):</p>
-<p><code>02-use-cases/05-collab-chat-ui/runs/cloud-demo-newharness-0504/run-batch-1778496412535-84ab01b6/</code></p>
+<p><code>examples/collab-chat-ui/sample-run/</code></p>
 <p>Typical contents:</p>
 <ul>
 <li>per-user materialized output artifacts,</li>
@@ -1281,8 +1281,8 @@ This Repository</h2>
 </ul>
 <p>Associated process documentation in this repo:</p>
 <ul>
-<li><code>docs/process/work-reports/2026-05-04-cloud-newharness-evidence.md</code></li>
-<li><code>docs/process/work-reports/2026-05-04-collab-multi-user-work-report.md</code></li>
+<li><code>docs/evidence/reports/2026-05-04-cloud-newharness-evidence.md</code></li>
+<li><code>docs/evidence/reports/2026-05-04-collab-multi-user-work-report.md</code></li>
 </ul>
 <p>These anchors provide concrete reproducibility for architecture
 claims in this document.</p>
@@ -1384,12 +1384,12 @@ https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-operations
 </ul>
 <h3 id="repository-anchors">Repository anchors</h3>
 <ul>
-<li><code>02-use-cases/05-collab-chat-ui/README.md</code></li>
-<li><code>02-use-cases/05-collab-chat-ui/app.py</code></li>
-<li><code>02-use-cases/05-collab-chat-ui/static/index.html</code></li>
-<li><code>02-use-cases/05-collab-chat-ui/runs/cloud-demo-newharness-0504/run-batch-1778496412535-84ab01b6/</code></li>
-<li><code>docs/process/work-reports/2026-05-04-cloud-newharness-evidence.md</code></li>
-<li><code>docs/process/work-reports/2026-05-04-collab-multi-user-work-report.md</code></li>
+<li><code>examples/collab-chat-ui/README.md</code></li>
+<li><code>examples/collab-chat-ui/app.py</code></li>
+<li><code>examples/collab-chat-ui/static/index.html</code></li>
+<li><code>examples/collab-chat-ui/sample-run/</code></li>
+<li><code>docs/evidence/reports/2026-05-04-cloud-newharness-evidence.md</code></li>
+<li><code>docs/evidence/reports/2026-05-04-collab-multi-user-work-report.md</code></li>
 </ul>
 <h3 id="prior-continuity-reference">Prior continuity reference</h3>
 <ul>
@@ -1402,7 +1402,7 @@ https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-operations
 <h2 id="appendix-a-image-asset-pack-for-this-revision">Appendix A: Image
 Asset Pack For This Revision</h2>
 <p>All diagrams for this revision are under:</p>
-<p><code>docs/assets/articles/agentcore-harness-memory-continuity-v3/</code></p>
+<p><code>docs/article/assets/</code></p>
 <p>Generated files:</p>
 <ol type="1">
 <li><code>01-hero-continuity-bridge.png</code></li>
@@ -1659,7 +1659,7 @@ order.</p>
 <li><code>app.py</code> for backend behavior and API contract.</li>
 <li><code>static/index.html</code> for orchestration logic and evidence
 rendering.</li>
-<li><code>README.md</code> for run and credential setup.</li>
+<li><code>docs/SETUP.md</code> for run and credential setup.</li>
 </ul>
 <h3 id="backend-function-order-to-read">Backend function order to
 read</h3>

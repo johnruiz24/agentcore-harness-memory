@@ -3,7 +3,7 @@
 **Authors:** John Ruiz and Luis Dias  
 **Estimated read:** 20 min
 
-![Continuity bridge and collaboration system context](../../assets/articles/agentcore-harness-memory-continuity-v3/01-hero-continuity-bridge.png)
+![Continuity bridge and collaboration system context](./assets/01-hero-continuity-bridge.png)
 *Figure 1. The continuity bridge: long-term memory continuity from the previous project, plus harness collaboration continuity from this worktree.*
 
 At 10:46 UTC, the run looked perfect.
@@ -59,7 +59,7 @@ You can have excellent memory and still fail collaboration if:
 
 That is why this implementation treats harness-level message orchestration as its own runtime discipline.
 
-![System context map: actor, sessions, memory namespace, outputs](../../assets/articles/agentcore-harness-memory-continuity-v3/02-system-context-map.png)
+![System context map: actor, sessions, memory namespace, outputs](./assets/02-system-context-map.png)
 *Figure 2. System context: one shared channel actor for semantic memory, independent runtime sessions per user, and explicit artifact contracts.*
 
 The architectural continuity between projects is deliberate:
@@ -129,7 +129,7 @@ In abstract terms, Bedrock AgentCore Harness is a runtime envelope for invoking 
 
 In this repository, it is the message-orchestration substrate behind a local collaborative test console.
 
-The server (`02-use-cases/05-collab-chat-ui/app.py`) provides:
+The server (`examples/collab-chat-ui/app.py`) provides:
 
 - control-plane harness metadata resolution,
 - data-plane invocation where each inbound user message is bound to `runtimeSessionId` and `actorId=channel-...`,
@@ -138,7 +138,7 @@ The server (`02-use-cases/05-collab-chat-ui/app.py`) provides:
 - explicit integration stage,
 - and local API endpoints consumed by the dashboard.
 
-![Control plane and data plane separation for the harness workflow](../../assets/articles/agentcore-harness-memory-continuity-v3/03-control-vs-data-plane.png)
+![Control plane and data plane separation for the harness workflow](./assets/03-control-vs-data-plane.png)
 *Figure 3. Control plane resolves harness/memory metadata. Data plane executes per-user invocations under shared actor semantics.*
 
 This distinction matters operationally:
@@ -184,7 +184,7 @@ It does five critical jobs:
 4. Executes explicit integration stage for `svg_and_integrate` flow.
 5. Produces a consolidated execution report JSON with memory timeline.
 
-![Dashboard orchestration flow for the 3-prompt run](../../assets/articles/agentcore-harness-memory-continuity-v3/04-dashboard-run-three-flow.png)
+![Dashboard orchestration flow for the 3-prompt run](./assets/04-dashboard-run-three-flow.png)
 *Figure 4. The dashboard executes an evidence-first orchestration sequence, not just a visual wrapper around single calls.*
 
 In practice, this is what turns "prompt experiments" into repeatable operations.
@@ -206,7 +206,7 @@ That gives us two forms of isolation at once:
 - **semantic continuity isolation:** shared by channel,
 - **runtime execution isolation:** separated by user session.
 
-![Shared actor memory with per-user session isolation](../../assets/articles/agentcore-harness-memory-continuity-v3/05-shared-actor-session-isolation.png)
+![Shared actor memory with per-user session isolation](./assets/05-shared-actor-session-isolation.png)
 *Figure 5. Multi-user collaboration without cross-session runtime contamination.*
 
 This is the exact bridge to long-term memory work: shared semantic substrate, scoped runtime execution, and explicit harness-managed message routing.
@@ -221,7 +221,7 @@ At the end of each invoke, `_append_chat_record(...)` writes a compact memory re
 
 The UI then reads memory snapshots before/after users and final state, creating a run-local memory timeline.
 
-![Memory record lifecycle from invoke to namespace listing](../../assets/articles/agentcore-harness-memory-continuity-v3/06-memory-record-lifecycle.png)
+![Memory record lifecycle from invoke to namespace listing](./assets/06-memory-record-lifecycle.png)
 *Figure 6. Record creation and retrieval path used in run validation.*
 
 Key point: memory writes are intentionally summary-level. Full forensic depth is in trace/artifact outputs.
@@ -232,7 +232,7 @@ Key point: memory writes are intentionally summary-level. Full forensic depth is
 
 For invalid attempts, it rewrites prompt context with explicit correction instruction and retries until success or attempt cap.
 
-![Expected-format validation and retry envelope](../../assets/articles/agentcore-harness-memory-continuity-v3/07-expected-format-validation-retry.png)
+![Expected-format validation and retry envelope](./assets/07-expected-format-validation-retry.png)
 *Figure 7. Prompt correction loop is explicit and bounded, preventing infinite retry behavior.*
 
 This mechanism significantly reduces downstream integration noise.
@@ -251,7 +251,7 @@ Backend integration endpoint:
 
 UI checks `integrationValid` when contract requires both integrated HTML and integrated Markdown outputs.
 
-![Two-step svg_and_integrate contract](../../assets/articles/agentcore-harness-memory-continuity-v3/08-svg-and-integrate-contract.png)
+![Two-step svg_and_integrate contract](./assets/08-svg-and-integrate-contract.png)
 *Figure 8. Output generation and cross-artifact integration are distinct responsibilities by design.*
 
 ### Artifact materialization as first-class output
@@ -267,7 +267,7 @@ This design allows:
 - post-run comparison,
 - and run-bound forensics.
 
-![Artifact materialization pipeline in the collab run](../../assets/articles/agentcore-harness-memory-continuity-v3/09-artifact-materialization-pipeline.png)
+![Artifact materialization pipeline in the collab run](./assets/09-artifact-materialization-pipeline.png)
 *Figure 9. Run outputs are persisted as inspectable artifacts, not transient chat text.*
 
 ### Observability surface
@@ -281,7 +281,7 @@ The dashboard and backend together provide observability across:
 - memory evidence (`before`, `after-userX`, final),
 - and contract result (`integrationValid`, failures list).
 
-![Observability surface and evidence layers](../../assets/articles/agentcore-harness-memory-continuity-v3/10-observability-surface.png)
+![Observability surface and evidence layers](./assets/10-observability-surface.png)
 *Figure 10. Evidence model required for operator-trustworthy collaboration runs.*
 
 ---
@@ -299,7 +299,7 @@ The main failure classes here:
 - AWS profile/credential issues,
 - stale local server build in long-running development sessions.
 
-![Failure mode matrix for harness collaboration](../../assets/articles/agentcore-harness-memory-continuity-v3/11-failure-mode-matrix.png)
+![Failure mode matrix for harness collaboration](./assets/11-failure-mode-matrix.png)
 *Figure 11. Failure classes mapped to detection points and recovery actions.*
 
 Current mitigations include:
@@ -336,7 +336,7 @@ Together, they form a two-layer model:
 - **Layer A: Memory continuity** (what survives over time)
 - **Layer B: Collaboration continuity** (what survives across users and contracts in the same run)
 
-![Bridge from long-term memory to multi-user harness continuity](../../assets/articles/agentcore-harness-memory-continuity-v3/12-agentic-memory-to-harness-bridge.png)
+![Bridge from long-term memory to multi-user harness continuity](./assets/12-agentic-memory-to-harness-bridge.png)
 *Figure 12. Long-term memory continuity is necessary but insufficient without collaboration contract continuity.*
 
 Operationally, this means the system can now do both:
@@ -358,7 +358,7 @@ Even though this UI is local, the execution model crosses boundaries:
 - local run artifact storage,
 - local observability console.
 
-![Deployment topology and runtime components](../../assets/articles/agentcore-harness-memory-continuity-v3/13-deployment-topology.png)
+![Deployment topology and runtime components](./assets/13-deployment-topology.png)
 *Figure 13. Minimal practical topology for local collaborative harness testing with cloud execution.*
 
 This split allows rapid iteration locally while validating real cloud behavior.
@@ -379,7 +379,7 @@ The key trust boundaries in this workflow:
 
 Credential and profile errors are explicitly handled (`NoCredentialsError`, `ProfileNotFound`) and surfaced in JSON responses, improving diagnosability without silent failures.
 
-![Trust boundaries and validation gates](../../assets/articles/agentcore-harness-memory-continuity-v3/14-trust-boundaries-security.png)
+![Trust boundaries and validation gates](./assets/14-trust-boundaries-security.png)
 *Figure 14. Security and trust boundaries in local-to-cloud collaborative harness operation.*
 
 This is not a hardened internet-facing service, but it has the core safeguards needed for reliable engineering workflows.
@@ -393,7 +393,7 @@ A reliable collaboration system needs a repeatable runbook.
 ### Step 1: Start server in target worktree
 
 ```bash
-cd 02-use-cases/05-collab-chat-ui
+cd examples/collab-chat-ui
 python3 app.py
 ```
 
@@ -460,7 +460,7 @@ Capture:
 - integrated artifacts,
 - and key memory records.
 
-![Operations runbook loop for reliable collaboration tests](../../assets/articles/agentcore-harness-memory-continuity-v3/15-operations-runbook-loop.png)
+![Operations runbook loop for reliable collaboration tests](./assets/15-operations-runbook-loop.png)
 *Figure 15. Standardized execution loop for repeatable evidence-first collaboration testing.*
 
 This runbook gives a deterministic completion criterion:
@@ -550,7 +550,7 @@ Why it matters:
 
 Primary run evidence (sample used in analysis):
 
-`02-use-cases/05-collab-chat-ui/runs/cloud-demo-newharness-0504/run-batch-1778496412535-84ab01b6/`
+`examples/collab-chat-ui/sample-run/`
 
 Typical contents:
 
@@ -561,8 +561,8 @@ Typical contents:
 
 Associated process documentation in this repo:
 
-- `docs/process/work-reports/2026-05-04-cloud-newharness-evidence.md`
-- `docs/process/work-reports/2026-05-04-collab-multi-user-work-report.md`
+- `docs/evidence/reports/2026-05-04-cloud-newharness-evidence.md`
+- `docs/evidence/reports/2026-05-04-collab-multi-user-work-report.md`
 
 These anchors provide concrete reproducibility for architecture claims in this document.
 
@@ -663,12 +663,12 @@ This worktree is the second layer.
 
 ### Repository anchors
 
-- `02-use-cases/05-collab-chat-ui/README.md`
-- `02-use-cases/05-collab-chat-ui/app.py`
-- `02-use-cases/05-collab-chat-ui/static/index.html`
-- `02-use-cases/05-collab-chat-ui/runs/cloud-demo-newharness-0504/run-batch-1778496412535-84ab01b6/`
-- `docs/process/work-reports/2026-05-04-cloud-newharness-evidence.md`
-- `docs/process/work-reports/2026-05-04-collab-multi-user-work-report.md`
+- `examples/collab-chat-ui/README.md`
+- `examples/collab-chat-ui/app.py`
+- `examples/collab-chat-ui/static/index.html`
+- `examples/collab-chat-ui/sample-run/`
+- `docs/evidence/reports/2026-05-04-cloud-newharness-evidence.md`
+- `docs/evidence/reports/2026-05-04-collab-multi-user-work-report.md`
 
 ### Prior continuity reference
 
@@ -681,7 +681,7 @@ This worktree is the second layer.
 
 All diagrams for this revision are under:
 
-`docs/assets/articles/agentcore-harness-memory-continuity-v3/`
+`docs/article/assets/`
 
 Generated files:
 
@@ -914,7 +914,7 @@ Start with:
 
 - `app.py` for backend behavior and API contract.
 - `static/index.html` for orchestration logic and evidence rendering.
-- `README.md` for run and credential setup.
+- `docs/SETUP.md` for run and credential setup.
 
 ### Backend function order to read
 

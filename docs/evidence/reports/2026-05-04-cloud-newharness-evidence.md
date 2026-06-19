@@ -6,9 +6,9 @@
 - Sessions: {'user1': 'u1-afebf058e0f64540af37bd3ee96ceab3', 'user2': 'u2-ec7ce4a7ecf144c3817509b7d9c85cd5', 'user3': 'u3-1f6222e2391d4195a52297b3327d19bc'}
 
 ## Generated Artifacts
-- site: 02-use-cases/04-collaborative-multi-user/artifacts-cloud-demo-0504/site.html
-- deck: 02-use-cases/04-collaborative-multi-user/artifacts-cloud-demo-0504/deck.md
-- image: 02-use-cases/04-collaborative-multi-user/artifacts-cloud-demo-0504/hero.svg
+- site: examples/collaborative-multi-user/cloud-sample/site.html
+- deck: examples/collaborative-multi-user/cloud-sample/deck.md
+- image: examples/collaborative-multi-user/cloud-sample/hero.svg
 
 ## Memory Assertions
 - write_user12 successfulRecords: 2

@@ -36,10 +36,10 @@ import uuid
 import shutil
 
 # Add project root so helpers are importable
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 
-from shared.iam import create_harness_role
-from shared.client import get_agentcore_client, get_agentcore_control_client
+from lib.iam import create_harness_role
+from lib.client import get_agentcore_client, get_agentcore_control_client
 
 REGION = os.getenv("AWS_DEFAULT_REGION")
 
