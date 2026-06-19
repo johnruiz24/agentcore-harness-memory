@@ -2,10 +2,10 @@
 
 ![Harness continuity hero](./docs/article/assets/01-hero-continuity-bridge.png)
 
-> Reference repository for the article on multi-user Bedrock AgentCore Harness orchestration with shared channel memory, per-user session isolation, and evidence-first validation.
+> Reference repository for multi-user Bedrock AgentCore Harness orchestration with shared channel memory, per-user session isolation, and evidence-first validation.
 
 ![Status](https://img.shields.io/badge/status-reference%20repo-brightgreen.svg)
-![Article](https://img.shields.io/badge/article-included-blue.svg)
+![Testing](https://img.shields.io/badge/testing-documented-blue.svg)
 ![Examples](https://img.shields.io/badge/examples-runnable-orange.svg)
 
 ## Problem & Scope
@@ -19,7 +19,24 @@ This repository focuses on the harder production question:
 - share one channel memory timeline,
 - and leave behind enough evidence to verify that the collaboration was actually correct?
 
-The repository packages the article, the runnable examples behind it, and the supporting infrastructure used in the tests.
+This repository focuses on the collaboration runtime itself: the runnable flows, the deploy lane, and the evidence that proves the behavior.
+
+## What The Solution Does
+
+The solution implements one collaboration pattern:
+
+- three independent users send requests through one Harness
+- each user gets an isolated `runtimeSessionId`
+- all users share one channel-derived `actorId`
+- outputs are validated by expected contract
+- artifacts and traces are written so the run can be audited afterward
+
+In practical terms, this gives you:
+
+- shared semantic continuity across users in one channel
+- isolation between user execution threads
+- deterministic evidence for HTML, Markdown, and SVG flows
+- an explicit integration stage for `svg_and_integrate`
 
 ## What This Repo Contains
 
@@ -33,15 +50,15 @@ The repository packages the article, the runnable examples behind it, and the su
 ### Documentation & Evidence
 
 - `docs/article/`
-  Published article bundle and image assets.
+  Published article bundle and the images used inside it.
 - `docs/evidence/`
   Harness test reports and work reports.
 - `docs/SETUP.md`
   Minimal environment and run instructions.
-- `docs/EXAMPLES.md`
-  Runnable example guide.
 - `docs/ARCHITECTURE.md`
   High-level repository and runtime model.
+- `docs/TESTING.md`
+  How to run and validate the collaboration flows.
 
 ### Deployment & Registry Support
 
@@ -93,6 +110,56 @@ python3 examples/collaborative-multi-user/run.py \
   --image-brief "hero image with aurora sky and modern travel UI"
 ```
 
+## How To Test The Result
+
+There are two main validation paths.
+
+### 1. UI-driven collaboration test
+
+Run:
+
+```bash
+cd examples/collab-chat-ui
+python3 app.py
+```
+
+Then use the browser UI at `http://127.0.0.1:8787` to execute the 3-user flow.
+
+Expected result:
+
+- `user1` returns HTML
+- `user2` returns Markdown
+- `user3` returns SVG
+- integration produces combined site and deck outputs
+- artifacts are written under `examples/collab-chat-ui/runs/`
+
+### 2. Scripted collaboration test
+
+Run:
+
+```bash
+python3 examples/collaborative-multi-user/run.py \
+  --harness-id <HARNESS_ID> \
+  --channel-id demo-room \
+  --site-topic "Nordic Eco Tourism" \
+  --deck-topic "Autonomous AI Governance" \
+  --image-brief "hero image with aurora sky and modern travel UI"
+```
+
+Expected result:
+
+- HTML, Markdown, and SVG artifacts are created
+- `run_report.json` is created
+- the shared-memory flow can be inspected after the run
+
+Stored evidence is already included under:
+
+- `examples/collab-chat-ui/sample-run/`
+- `examples/collaborative-multi-user/sample-artifacts/`
+- `examples/collaborative-multi-user/cloud-sample/`
+- `docs/evidence/harness-tests/`
+- `docs/evidence/reports/`
+
 ## Repository Structure
 
 ```text
@@ -101,9 +168,8 @@ agentcore-harness-memory-continuity/
 │   ├── article/
 │   ├── evidence/
 │   ├── ARCHITECTURE.md
-│   ├── EXAMPLES.md
-│   ├── IMAGE_GENERATION.md
-│   └── SETUP.md
+│   ├── SETUP.md
+│   └── TESTING.md
 ├── examples/
 │   ├── collab-chat-ui/
 │   └── collaborative-multi-user/
@@ -140,11 +206,9 @@ For a fuller walkthrough, see [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md).
 | Document | Purpose |
 | --- | --- |
 | [docs/article/index.html](./docs/article/index.html) | Published article bundle |
-| [docs/article/source.md](./docs/article/source.md) | Article source |
 | [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) | Runtime model and repo map |
 | [docs/SETUP.md](./docs/SETUP.md) | Installation and execution |
-| [docs/EXAMPLES.md](./docs/EXAMPLES.md) | Example entry points |
-| [docs/IMAGE_GENERATION.md](./docs/IMAGE_GENERATION.md) | Image workflow using `gpt-image-2` |
+| [docs/TESTING.md](./docs/TESTING.md) | How to validate the solution |
 
 ## Important Note On The Two UI Lanes
 
@@ -166,13 +230,3 @@ If you want proof before code reading, start here:
 - `examples/collaborative-multi-user/cloud-sample/`
 - `docs/evidence/harness-tests/`
 - `docs/evidence/reports/`
-
-## Image Notes
-
-The article image set is stored under `docs/article/assets/`.
-
-For future revisions, this repo standardizes on:
-
-- `gpt-image-2`
-
-Prompts and generation logs live beside the image assets.
